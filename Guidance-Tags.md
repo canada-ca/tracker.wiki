@@ -1,0 +1,74 @@
+**DMARC**
+
+Stage1 - Assess
+* No tags necessary
+
+Stage2 - Deploy
+* Must have dmarc1, dmarc4
+
+Stage3 - Enforce
+* Must have dmarc2
+
+Stage4 - Maintain
+* Must have dmarc3, dmarc4, dmarc8
+* Cannot have dmarc1, dmarc2, dmarc5, dmarc9
+
+Notes:
+* dmarc4 / Pct-100 also applied if pct tag is missing
+
+| tag_id | tag_name | guidance | ref_links
+| ------ | ------ | ------ | ------ |
+ | dmarc1 | DMARC-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
+ | dmarc2 | DMARC-missing | Follow implementation guide | link | 
+ | dmarc3 | P-missing | Follow implementation guide | link | 
+ | dmarc4 | P-none | Follow implementation guide | link | 
+ | dmarc5 | P-quarantine | Follow implementation guide | link | 
+ | dmarc6 | P-reject | Maintain deployment | link | 
+ | dmarc7 | PCT-100 | Policy applies to all of mailflow | TBD | 
+ | dmarc8 | PCT-xx | Policy applies to percentage of mailflow | TBD | 
+ | dmarc9 | PCT-invalid | Invalid percent | TBD | 
+ | dmarc10 | RUA-CCCS | CCCS added to Aggregate sender list | TBD | 
+ | dmarc11 | RUF-CCCS | CCCS added to Forensic sender list | TBD | 
+ | dmarc12 | RUA-none | No RUAs defined | TBD | 
+ | dmarc13 | RUF-none | No RUFs defined | TBD | 
+ | dmarc14 | TXT-DMARC-enabled | Verification TXT records for all 3rd party senders exist | TBD | 
+ | dmarc15 | TXT-DMARC-missing | Verification TXT records for some/all 3rd party senders missing | Contact 3rd party | 
+ | dmarc16 | SP-missing | Follow implementation guide | link | 
+ | dmarc17 | SP-none | Follow implementation guide | link | 
+ | dmarc18 | SP-quarantine | Follow implementation guide | link | 
+ | dmarc19 | SP-reject | Maintain deployment | link | 
+ | dmarc20 | PCT-none-exists | PCT should be 100, or not included, if p=none | link |
+ | dmarc21 | PCT-0 | Policy applies to no part of mailflow - irregular config | link |
+ | dmarc22 | CNAME-DMARC | Domain uses potentially-outsourced DMARC service | link |
+
+**SPF**
+
+| tag_id | tag_name | guidance | ref_links
+| ------ | ------ | ------ | ------ |
+| spf1 | SPF-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
+| spf2 | SPF-missing | Follow implementation guide | link | 
+| spf3 | SPF-bad-path | SPF implemented in incorrect subdomain | link | 
+| spf3 | ALL-missing | Follow implementation guide | link | 
+| spf4 | ALL-allow | Follow implementation guide | link | 
+| spf5 | ALL-neutral | Follow implementation guide | link | 
+| spf6 | ALL-softfail | Maintain deployment | link | 
+| spf7 | ALL-hardfail | Maintain deployment | link | 
+| spf8 | ALL-redirect | Uses redirect tag with All | link |
+| spf9 | A-all | Follow implementation guide | link |
+| spf10 | INCLUDE-limit | More than 10 lookups - Follow implementation guide | link |
+
+**DKIM**
+
+| tag_id | tag_name | guidance | ref_links
+| ------ | ------ | ------ | ------ |
+| dkim1 | DKIM-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
+| dkim2 | DKIM-missing | Follow implementation guide | link | 
+| dkim3 | P-sub1024 | Public key RSA and key length <1024 | link | 
+| dkim4 | P-1024 | Public key RSA and key length 1024 | link | 
+| dkim5 | P-2048 | Public key RSA and key length 2048 or higher | link | 
+| dkim6 | P-invalid | Invalid public key | link |
+| dkim7 | DKIM-tag-invalid | Invalid DKIM tag | link |
+| dkim8 | DKIM-value-invalid | Invalid DKIM value | link |
+| dkim9 | T-enabled | Testing enabled | link | 
+
+
