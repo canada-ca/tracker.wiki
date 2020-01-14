@@ -34,3 +34,6 @@
 * Proper Dev/Staging/Prod environments for releases
 * Tagged container builds
 * CircleCI
+
+# Testing
+* Implement testing in accordance with the test cases wiki page
