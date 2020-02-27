@@ -3,3 +3,5 @@
 * a11y (https://github.com/pa11y/pa11y)
 * RPKI for BGP (https://rpki-monitor.antd.nist.gov/  |   https://nlnetlabs.nl/projects/rpki/routinator/)
 * webauthn integration
+* Scoring
+* Results Filter
