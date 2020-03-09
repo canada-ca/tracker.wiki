@@ -62,13 +62,17 @@ Notes:
 | tag_id | tag_name | guidance | ref_links
 | ------ | ------ | ------ | ------ |
 | dkim1 | DKIM-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
-| dkim2 | DKIM-missing | Follow implementation guide | link | 
-| dkim3 | P-sub1024 | Public key RSA and key length <1024 | link | 
-| dkim4 | P-1024 | Public key RSA and key length 1024 | link | 
-| dkim5 | P-2048 | Public key RSA and key length 2048 or higher | link | 
-| dkim6 | P-invalid | Invalid public key | link |
-| dkim7 | DKIM-tag-invalid | Invalid DKIM tag | link |
-| dkim8 | DKIM-value-invalid | Invalid DKIM value | link |
-| dkim9 | T-enabled | Testing enabled | link | 
+| dkim2 | DKIM-missing | Follow implementation guide | link |
+| dkim3 | DKIM-missing-mx-O365 | DKIM record missing but MX uses O365. Follow cloud-specific guidance | link |
+| dkim4 | DKIM-missing-O365-misconfigured | DKIM CNAMEs do not exist, but MX points to *.onmicrosoft.com and SPF record includes O365. | link | 
+| dkim5 | P-sub1024 | Public key RSA and key length <1024 | link | 
+| dkim6 | P-1024 | Public key RSA and key length 1024 | link | 
+| dkim7 | P-2048 | Public key RSA and key length 2048 | link | 
+| dkim8 | P-4096 | Public key RSA and key length 4096 or higher | link | 
+| dkim9 | P-invalid | Invalid public key | link |
+| dkim10 | P-update-recommended | Public key in use for longer than 1 year | link |
+| dkim11 | DKIM-tag-invalid | Invalid DKIM tag | link |
+| dkim12 | DKIM-value-invalid | Invalid DKIM value | link |
+| dkim13 | T-enabled | Testing enabled | link | 
 
 
