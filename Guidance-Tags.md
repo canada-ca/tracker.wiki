@@ -89,3 +89,21 @@ Notes:
 | ssl8 | SSL-invalid-cipher | One or more ciphers in use are not compliant with guidelines | link | 
 | ssl9 | Vulnerability-heartbleed | Vulnerable to Heartbleed bug | link |
 | ssl10 | Vulnerability-ccs-injection | Vulnerable to OpenSSL CCS Injection | link |
+
+**HTTPS**
+
+| tag_id | tag_name | guidance | ref_links
+| ------ | ------ | ------ | ------ |
+| https1 | HTTPS-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
+| https2 | HTTPS-missing | Follow implementation guide | link |
+| https3 | HTTPS-downgraded | Canonical HTTPS endpoint internally redirects to HTTP. Follow guidance. | link |
+| https4 | HTTPS-bad-chain | HTTPS certificate chain is invalid | link | 
+| https5 | HTTPS-bad-hostname | HTTPS endpoint failed hostname validation | link | 
+| https6 | HTTPS-weakly-enforced | Domain does not default to HTTPS | link | 
+| https7 | HTTPS-moderately-enforced | Domain defaults to HTTPS, but eventually redirects to HTTP | link | 
+| https8 | HSTS-missing | HTTP Strict Transport Security (HSTS) not implemented | link | 
+| https9 | HSTS-short-age | HTTP Strict Transport Security (HSTS) policy maximum age is shorter than one year | link |
+| https10 | HSTS-preload-ready | Domain not pre-loaded by HSTS, but is pre-load ready | link |
+| https11 | HSTS-not-preloaded | Domain not pre-loaded by HSTS | link | 
+| https12 | HTTPS-certificate-expired | HTTPS certificate is expired | link | 
+| https13 | HTTPS-certificate-self-signed | HTTPS certificate is self-signed | link |
