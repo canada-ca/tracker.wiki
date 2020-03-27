@@ -71,8 +71,8 @@ Notes:
 | dkim8 | P-4096 | Public key RSA and key length 4096 or higher | link | 
 | dkim9 | P-invalid | Invalid public key | link |
 | dkim10 | P-update-recommended | Public key in use for longer than 1 year | link |
-| dkim11 | DKIM-tag-invalid | Invalid DKIM tag | link |
-| dkim12 | DKIM-value-invalid | Invalid DKIM value | link |
+| dkim11 | DKIM-invalid-crypto | DKIM key does not use RSA | link |
+| dkim12 | DKIM-value-invalid | DKIM TXT record invalid | link |
 | dkim13 | T-enabled | Testing enabled | link | 
 
 **SSL**
