@@ -48,14 +48,14 @@ Notes:
 | spf1 | SPF-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
 | spf2 | SPF-missing | Follow implementation guide | link | 
 | spf3 | SPF-bad-path | SPF implemented in incorrect subdomain | link | 
-| spf3 | ALL-missing | Follow implementation guide | link | 
-| spf4 | ALL-allow | Follow implementation guide | link | 
-| spf5 | ALL-neutral | Follow implementation guide | link | 
-| spf6 | ALL-softfail | Maintain deployment | link | 
-| spf7 | ALL-hardfail | Maintain deployment | link | 
-| spf8 | ALL-redirect | Uses redirect tag with All | link |
-| spf9 | A-all | Follow implementation guide | link |
-| spf10 | INCLUDE-limit | More than 10 lookups - Follow implementation guide | link |
+| spf4 | ALL-missing | Follow implementation guide | link | 
+| spf5 | ALL-allow | Follow implementation guide | link | 
+| spf6 | ALL-neutral | Follow implementation guide | link | 
+| spf7 | ALL-softfail | Maintain deployment | link | 
+| spf8 | ALL-hardfail | Maintain deployment | link | 
+| spf9 | ALL-redirect | Uses redirect tag with All | link |
+| spf10 | A-all | Follow implementation guide | link |
+| spf11 | INCLUDE-limit | More than 10 lookups - Follow implementation guide | link |
 
 **DKIM**
 
