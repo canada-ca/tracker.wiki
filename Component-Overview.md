@@ -7,6 +7,7 @@ The scanners aim to provide a cloud-native and platform-agnostic solution that c
 This consists of:
 
 Knative Serving - Cloud-native scanning services with configurable autoscaling
+
 Waitress - Python WSGI server running on scanner deployments
 
 ### HTTPS Scanning
