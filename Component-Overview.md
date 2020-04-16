@@ -18,6 +18,8 @@ Knative Serving - Cloud-native scanning services with configurable autoscaling
 
 Waitress - Python WSGI server running on scanner deployments
 
+Flask - https://flask.palletsprojects.com/en/1.1.x/
+
 ### HTTPS Scanning
 
 HTTPS scanning functionality adapted and extended from pshtt
