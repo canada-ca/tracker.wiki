@@ -52,6 +52,6 @@ Grafana (https://grafana.com/)
 
 
 # API
-We are using Python with [Graphene](https://graphene-python.org/) a Python GraphQL implementation to serve a GraphQL API to the user. The API is ran inside a Docker Container that is provisioned by Kubernetes and scaled appropriately determined by the amount of HTTP requests it is receiving.
+We are using Python with [Graphene](https://graphene-python.org/) a Python GraphQL implementation to serve a GraphQL API to the user. The API is run inside a Docker Container that is provisioned by Kubernetes and scaled appropriately as determined by the volume of inbound HTTP requests.
 
 ![GraphQL API](https://user-images.githubusercontent.com/7891920/79467571-4673a600-7fd4-11ea-819c-e228f5855e8b.png)
