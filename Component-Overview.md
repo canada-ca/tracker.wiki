@@ -33,6 +33,9 @@ https://launchpad.net/dkimpy
 ### Logging and Metrics
 
 Logging stack consists of 3 components:
+
 Prometheus (https://prometheus.io/)
+
 Prometheus Node Exporter (https://github.com/prometheus/node_exporter)
+
 Grafana (https://grafana.com/)
