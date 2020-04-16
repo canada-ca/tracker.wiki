@@ -4,6 +4,8 @@
 
 The scanners aim to provide a cloud-native and platform-agnostic solution that can be extended easily and scaled to handle any workload or traffic volume.
 
+![](https://user-images.githubusercontent.com/29904852/79458119-bfb8cc00-7fc7-11ea-888c-bab576e46b6d.png)
+
 This consists of:
 
 Knative Serving - Cloud-native scanning services with configurable autoscaling
