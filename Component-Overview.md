@@ -5,6 +5,7 @@
 The scanners aim to provide a cloud-native and platform-agnostic solution that can be extended easily and scaled to handle any workload or traffic volume.
 
 This consists of:
+
 Knative Serving - Cloud-native scanning services with configurable autoscaling
 Waitress - Python WSGI server running on scanner deployments
 
