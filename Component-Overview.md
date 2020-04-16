@@ -1,6 +1,6 @@
-Page to list/detail all of the different components used for this deployment.
+# Back End
 
-# Scanners
+## Scanners
 
 The scanners aim to provide a cloud-native and platform-agnostic solution that can be extended easily and scaled to handle any workload or traffic volume.
 
@@ -8,27 +8,27 @@ This consists of:
 Knative Serving - Cloud-native scanning services with configurable autoscaling
 Waitress - Python WSGI server running on scanner deployments
 
-## HTTPS Scanning
+### HTTPS Scanning
 
 HTTPS scanning functionality adapted and extended from pshtt
 https://github.com/cisagov/pshtt
 
-## SSL Scanning
+### SSL Scanning
 
 sslyze - TLS/SSL scanning library 
 https://github.com/nabla-c0d3/sslyze
 
-## DMARC Scanning
+### DMARC Scanning
 
 checkdmarc - SPF/DMARC DNS record validator 
 https://github.com/domainaware/checkdmarc
 
-## DKIM Scanning
+### DKIM Scanning
 
 dkimpy - DKIM (DomainKeys Identified Mail) validation 
 https://launchpad.net/dkimpy
 
-## Logging and Metrics
+### Logging and Metrics
 
 Logging stack consists of 3 components:
 Prometheus (https://prometheus.io/)
