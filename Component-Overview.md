@@ -10,7 +10,7 @@ For instance, if a scan's request headers include the flag "dkim = true", the pr
 
 After successful scanning, each individual "Scanner" Knative service will then send a request to the Result Processor containing the raw scan data. This data will be parsed and evaluated by the Result Processor and finally, inserted into the database. This data is then retrieved by the application, and guidance tags are generated based on parsed results.
 
-![](https://user-images.githubusercontent.com/29904852/79458119-bfb8cc00-7fc7-11ea-888c-bab576e46b6d.png)
+[[images/ScannerDiagram.png]]
 
 This consists of:
 
@@ -49,3 +49,9 @@ Prometheus (https://prometheus.io/)
 Prometheus Node Exporter (https://github.com/prometheus/node_exporter)
 
 Grafana (https://grafana.com/)
+
+
+# API
+We are using Python with [Graphene](https://graphene-python.org/) a Python GraphQL implementation to serve a GraphQL API to the user. The API is ran inside a Docker Container that is provisioned by Kubernetes and scaled appropriately determined by the amount of HTTP requests it is receiving.
+
+![GraphQL API](https://user-images.githubusercontent.com/7891920/79467571-4673a600-7fd4-11ea-819c-e228f5855e8b.png)
