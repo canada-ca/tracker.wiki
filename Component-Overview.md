@@ -49,3 +49,9 @@ Prometheus (https://prometheus.io/)
 Prometheus Node Exporter (https://github.com/prometheus/node_exporter)
 
 Grafana (https://grafana.com/)
+
+
+# API
+We are using Python with [Graphene](https://graphene-python.org/) a Python GraphQL implementation to serve a GraphQL API to the user. The API is ran inside a Docker Container that is provisioned by Kubernetes and scaled appropriately determined by the amount of HTTP requests it is receiving.
+
+![GraphQL API](https://user-images.githubusercontent.com/7891920/79464494-80db4400-7fd0-11ea-92ff-45e59c1d67d9.png)
