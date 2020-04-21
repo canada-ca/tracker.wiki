@@ -20,8 +20,8 @@ Notes:
 | ------ | ------ | ------ | ------ | ------
  | dmarc1 | DMARC-GC | Government of Canada domains subject to TBS guidelines | IT PIN | |
  | dmarc2 | DMARC-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC record | |
- | dmarc3 | P-missing | Follow implementation guide | link | 
- | dmarc4 | P-none | Follow implementation guide | link | 
+ | dmarc3 | P-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC record | | 
+ | dmarc4 | P-none | Follow implementation guide | A.3.5 Monitor DMARC Reports and Correct Misconfigurations | RFC 6.3 General Record Format, P | 
  | dmarc5 | P-quarantine | Follow implementation guide | link | 
  | dmarc6 | P-reject | Maintain deployment | link | 
  | dmarc7 | PCT-100 | Policy applies to all of mailflow | TBD | 
