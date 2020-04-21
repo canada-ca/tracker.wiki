@@ -18,8 +18,8 @@ Notes:
 
 | tag_id | tag_name | guidance | ref_links | ref_links_tech
 | ------ | ------ | ------ | ------ | ------
- | dmarc1 | DMARC-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
- | dmarc2 | DMARC-missing | Follow implementation guide | link | 
+ | dmarc1 | DMARC-GC | Government of Canada domains subject to TBS guidelines | IT PIN | |
+ | dmarc2 | DMARC-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC record | |
  | dmarc3 | P-missing | Follow implementation guide | link | 
  | dmarc4 | P-none | Follow implementation guide | link | 
  | dmarc5 | P-quarantine | Follow implementation guide | link | 
