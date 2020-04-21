@@ -16,8 +16,8 @@ Stage4 - Maintain
 Notes:
 * dmarc4 / Pct-100 also applied if pct tag is missing
 
-| tag_id | tag_name | guidance | ref_links
-| ------ | ------ | ------ | ------ |
+| tag_id | tag_name | guidance | ref_links | ref_links_tech
+| ------ | ------ | ------ | ------ | ------
  | dmarc1 | DMARC-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
  | dmarc2 | DMARC-missing | Follow implementation guide | link | 
  | dmarc3 | P-missing | Follow implementation guide | link | 
