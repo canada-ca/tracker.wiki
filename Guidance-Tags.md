@@ -13,6 +13,10 @@ Stage4 - Maintain
 * Must have dmarc3, dmarc4, dmarc8
 * Cannot have dmarc1, dmarc2, dmarc5, dmarc9
 
+* [CCCS DMARC Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
+* [DMARC RFC](https://tools.ietf.org/html/rfc7489)
+* [HTTPS ITPIN](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html)
+
 Notes:
 * dmarc4 / Pct-100 also applied if pct tag is missing
 
@@ -22,24 +26,24 @@ Notes:
  | dmarc2 | DMARC-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC record | |
  | dmarc3 | P-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC record | | 
  | dmarc4 | P-none | Follow implementation guide | A.3.5 Monitor DMARC Reports and Correct Misconfigurations | RFC 6.3 General Record Format, P | 
- | dmarc5 | P-quarantine | Follow implementation guide | link | 
- | dmarc6 | P-reject | Maintain deployment | link | 
- | dmarc7 | PCT-100 | Policy applies to all of mailflow | TBD | 
- | dmarc8 | PCT-xx | Policy applies to percentage of mailflow | TBD | 
- | dmarc9 | PCT-invalid | Invalid percent | TBD | 
- | dmarc10 | RUA-CCCS | CCCS added to Aggregate sender list | TBD | 
- | dmarc11 | RUF-CCCS | CCCS added to Forensic sender list | TBD | 
- | dmarc12 | RUA-none | No RUAs defined | TBD | 
- | dmarc13 | RUF-none | No RUFs defined | TBD | 
- | dmarc14 | TXT-DMARC-enabled | Verification TXT records for all 3rd party senders exist | TBD | 
- | dmarc15 | TXT-DMARC-missing | Verification TXT records for some/all 3rd party senders missing | Contact 3rd party | 
- | dmarc16 | SP-missing | Follow implementation guide | link | 
- | dmarc17 | SP-none | Follow implementation guide | link | 
- | dmarc18 | SP-quarantine | Follow implementation guide | link | 
- | dmarc19 | SP-reject | Maintain deployment | link | 
- | dmarc20 | PCT-none-exists | PCT should be 100, or not included, if p=none | link |
- | dmarc21 | PCT-0 | Policy applies to no part of mailflow - irregular config | link |
- | dmarc22 | CNAME-DMARC | Domain uses potentially-outsourced DMARC service | link |
+ | dmarc5 | P-quarantine | Follow implementation guide | A.4 Enforce | RFC 6.3 General Record Format, P |
+ | dmarc6 | P-reject | Maintain deployment | A.5 Maintain | RFC 6.3 General Record Format, P |
+ | dmarc7 | PCT-100 | Policy applies to all of mailflow | B.3.1 DMARC Records | RFC 6.3 General Record Format, PCT | 
+ | dmarc8 | PCT-xx | Policy applies to percentage of mailflow | TBD | RFC 6.3 General Record Format, PCT | 
+ | dmarc9 | PCT-invalid | Invalid percent | B.3.1 DMARC Records | RFC 6.3 General Record Format, PCT | 
+ | dmarc10 | RUA-CCCS | CCCS added to Aggregate sender list | B.3.1 DMARC Records | | 
+ | dmarc11 | RUF-CCCS | CCCS added to Forensic sender list | TBD | |
+ | dmarc12 | RUA-none | No RUAs defined | Owner has not configured Aggregate reporting. A.2.3 Deploy Initial DMARC record | RFC 6.3 General Record Format, RUA |
+ | dmarc13 | RUF-none | No RUFs defined | Owner has not configured Forensic reporting. Missing from guide- need v1.1 | RFC 6.3 General Record Format, RUF | 
+ | dmarc14 | TXT-DMARC-enabled | Verification TXT records for all 3rd party senders exist | TBD | |
+ | dmarc15 | TXT-DMARC-missing | Verification TXT records for some/all 3rd party senders missing | Contact 3rd party | RFC 7.1 Verifying External Destinations |
+ | dmarc16 | SP-missing | Follow implementation guide | A.2.3 Deploy Initial DMARC Record | | 
+ | dmarc17 | SP-none | Follow implementation guide | A3.5 Monitor DMARC Reports and Correct Misconfigurations | RFC 6.3 General Record Format, SP | 
+ | dmarc18 | SP-quarantine | Follow implementation guide | A.4 Enforce | RFC 6.3 General Record Format, SP | 
+ | dmarc19 | SP-reject | Maintain deployment | A.5 Maintain | RFC 6.3 General Record Format, SP | 
+ | dmarc20 | PCT-none-exists | PCT should be 100, or not included, if p=none | link | RFC 6.3 General Record Format, PCT |
+ | dmarc21 | PCT-0 | Policy applies to no part of mailflow - irregular config | B.3.1 DMARC Records | pct=0 will use the next lower level of enforcement and may result in irregular mail flow if parsed incorrectly (p=quarantine; pct=0 should be 'none' but mail agents may process messages based on Quarantine) |
+ | dmarc22 | CNAME-DMARC | Domain uses potentially-outsourced DMARC service | link | RFC 7.1 Verifying External Destinations |
 
 **SPF**
 
