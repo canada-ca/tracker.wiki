@@ -80,6 +80,19 @@ Notes:
 | dkim12 | DKIM-value-invalid | DKIM TXT record invalid | link |
 | dkim13 | T-enabled | Testing enabled | link | 
 
+**IP Address**
+
+| tag_id | tag_name | guidance | ref_links
+| ------ | ------ | ------ | ------ |
+| ip1 | IP-not-in-spf | IP address not listed in SPF record | DMARC summary / SPF record | 
+| ip2 | IP-spf-misaligned | Mismatch between header-from and envelope-from domains | DMARC summary | 
+| ip3 | IP-no-dkim-signature | No DKIM signature found | DMARC summary | 
+| ip4 | IP-dkim-failure | DKIM signature verification failed | DMARC summary |
+| ip5 | IP-dkim-misaligned | DKIM header and envelope from domains do not match | DMARC summary |
+| ip6 | IP-spf-and-dkim-aligned | Full DMARC pass | DMARC summary | 
+| ip7 | IP-forwarded | Original messages forwarded | DMARC summary |
+| ip8 | IP-arc-pass | Messages forwarded with valid ARC signature | DMARC summary | 
+ 
 **SSL**
 
 | tag_id | tag_name | guidance | ref_links
