@@ -88,7 +88,7 @@ Notes:
 | ip2 | IP-spf-misaligned | Mismatch between header-from and envelope-from domains | DMARC summary | 
 | ip3 | IP-no-dkim-signature | No DKIM signature found | DMARC summary | 
 | ip4 | IP-dkim-failure | DKIM signature verification failed | DMARC summary |
-| ip5 | IP-dkim-misaligned | DKIM header and envelope from domains do not match | DMARC summary |
+| ip5 | IP-dkim-misaligned | DKIM header and envelope-from domains do not match | DMARC summary |
 | ip6 | IP-spf-and-dkim-aligned | Full DMARC pass | DMARC summary | 
 | ip7 | IP-forwarded | Original messages forwarded | DMARC summary |
 | ip8 | IP-arc-pass | Messages forwarded with valid ARC signature | DMARC summary | 
