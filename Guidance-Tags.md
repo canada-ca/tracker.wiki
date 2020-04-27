@@ -85,13 +85,11 @@ Notes:
 | tag_id | tag_name | guidance | ref_links
 | ------ | ------ | ------ | ------ |
 | ip1 | IP-spf-failed | IP address not authorized for envelope-from domain | DMARC summary / SPF record | 
-| ip2 | IP-spf-passed | IP address authorized for envelope-from domain | DMARC summary / SPF record | 
-| ip3 | IP-spf-misaligned | Mismatch between header-from and envelope-from domains | DMARC summary | 
-| ip4 | IP-spf-aligned | SPF passed and domains aligned | DMARC summary | 
-| ip5 | IP-dkim-failed | DKIM signature verification failed | DMARC summary |
-| ip6 | IP-dkim-passed | DKIM signature verification succeeded | DMARC summary |
-| ip7 | IP-dkim-misaligned | Mismatch between DKIM header and envelope-from domains | DMARC summary |
-| ip8 | IP-dkim-aligned | DKIM passed and domains aligned | DMARC summary |
+| ip2 | IP-spf-misaligned | SPF passed but header-from and envelope-from domains do not match | DMARC summary | 
+| ip3 | IP-spf-aligned | DMARC passed with SPF | DMARC summary | 
+| ip4 | IP-dkim-failed | DKIM signature verification failed | DMARC summary |
+| ip5 | IP-dkim-misaligned | DKIM passed but DKIM header and envelope-from domains do not match | DMARC summary |
+| ip6 | IP-dkim-aligned | DMARC passed with DKIM | DMARC summary |
  
 **SSL**
 
