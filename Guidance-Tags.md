@@ -86,10 +86,10 @@ Notes:
 | ------ | ------ | ------ | ------ |
 | ip1 | IP-spf-failed | IP address not authorized for envelope-from domain | DMARC summary / SPF record | 
 | ip2 | IP-spf-misaligned | SPF passed but header-from and envelope-from domains do not match | DMARC summary | 
-| ip3 | IP-spf-aligned | DMARC passed with SPF | DMARC summary | 
+| ip3 | IP-spf-passed | DMARC passed with SPF | DMARC summary | 
 | ip4 | IP-dkim-failed | DKIM signature verification failed | DMARC summary |
 | ip5 | IP-dkim-misaligned | DKIM passed but DKIM header and envelope-from domains do not match | DMARC summary |
-| ip6 | IP-dkim-aligned | DMARC passed with DKIM | DMARC summary |
+| ip6 | IP-dkim-passed | DMARC passed with DKIM | DMARC summary |
  
 **SSL**
 
