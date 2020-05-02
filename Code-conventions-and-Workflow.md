@@ -1,7 +1,13 @@
 # Coding Conventions
 
+## Python
+
 * In order to ensure standard format across our Python code base, all Python code should be [run through Black](https://github.com/psf/black) before being committed to the repository
 * Code should also adhere to [the PEP 8 standard](https://www.python.org/dev/peps/pep-0008/) paying special attention to class/method/variable naming conventions
+
+## React
+
+* In order to ensure standard format across our React code base, all React code should be [run through Prettier](https://prettier.io/) before being committed to the repository
 
 # Work Flow
 
