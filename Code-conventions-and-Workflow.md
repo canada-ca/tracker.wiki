@@ -4,6 +4,9 @@
 
 * In order to ensure standard format across our Python code base, all Python code should be [run through Black](https://github.com/psf/black) before being committed to the repository
 * Code should also adhere to [the PEP 8 standard](https://www.python.org/dev/peps/pep-0008/) paying special attention to class/method/variable naming conventions
+* Variables/methods that contain/return collections should be pluralized.
+* Model classes return a single instance and should be singular
+* Methods of a class should not be prefixed with the name of the class: ie: user.user_name > user.name
 
 ## React
 
