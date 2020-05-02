@@ -16,7 +16,7 @@
 
 ## Git Branching
 
-* Feature branches should only encompass a single feature and be short lived (1-2 days) -- each branch will be reviewed by at least 2 team members before being squashed and merged
+* Feature branches should only encompass a single feature and be short lived (1-2 days) -- it is suggested that branches have been code reviewed before being squashed and merged, but feel free to use your discretion
 
 ## Schema Faker
 
