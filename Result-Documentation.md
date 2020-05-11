@@ -94,3 +94,42 @@ Denotes vulnerability to "Heartbleed" exploit
 
 ### openssl_ccs_injection
 Denotes vulnerability to OpenSSL CCS Injection
+
+
+## SPF
+
+### record
+Sender Policy Framework (SPF) record for domain
+
+### valid
+Denotes the validity of the domain's SPF record
+
+### dns_lookups
+DNS lookups involved in analyzing domain's SPF record. More than 10 DNS lookups results in an invalid SPF record.
+
+### parsed
+List of domains parsed for SPF record analysis, grouped by evaluated results (Pass/Neutral/Softfail/Fail)
+
+### parsed[pass]
+List of domains for which it can be confidently stated that the host identity is used legitimately
+
+### parsed[neutral]
+Equivalent to "none". No definitive statement can be made concerning the use of the host identity
+
+### parsed[softfail]
+Identity should be scrutinized thoroughly. It is strongly suspected that the host is not authorized.
+
+### parsed[fail]
+Host is not authorized.
+
+### parsed[include]
+List of included SPF records and associated domains. These count toward the DNS lookup limit.
+	
+### parsed[redirect]
+Specifies a domain to redirect toward. This SPF record will be parsed. This counts toward the DNS lookup limit.
+
+### parsed[exp]
+Explanation (Optional)
+
+### parsed[all]
+Describes how to handle emails that do not match specified mechanisms
