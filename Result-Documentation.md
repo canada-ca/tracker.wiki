@@ -46,4 +46,51 @@ Denotes whether the domain has been submitted and included within HSTS preload l
 Denotes whether HTTPS certificate in use is still valid
 
 ### self_signed_cert
-Denotes whether HTTPS certificate in use has been self-signed* 
+Denotes whether HTTPS certificate in use has been self-signed 
+
+## SSL
+
+### SSL_2_0
+Denotes support for SSL 2.0
+
+### SSL_3_0
+Denotes support for SSL 3.0
+
+### TLS_1_0
+Denotes support for TLS 1.0
+
+### TLS_1_1
+Denotes support for TLS 1.1
+
+### TLS_1_2
+Denotes support for TLS 1.2
+
+### TLS_1_3
+Denotes support for TLS 1.3
+
+### rc4
+Indicates whether any ciphers currently in use by the server utilize the RC4 stream cipher
+
+### 3des
+Indicates whether any ciphers currently in use by the server utilize the 3DES block cipher
+
+### strong_ciphers
+List of ciphers in use by the server deemed to be "strong". These are ECDHE suites utilizing either GCM or CHACHA20
+
+### acceptable_ciphers
+List of ciphers in use by the server deemed to be "acceptable". These suites make use of ECDHE or DHE, but do not utilize GCM or CHACHA20
+
+### weak_ciphers
+List of ciphers in use by the server deemed to be "weak" or in other words, are not compliant with security standards. These suites do not make use of ECDHE or DHE and may utilize insecure ciphers such as RC4 or 3DES
+
+### acceptable_certificate
+Certificate signed using either SHA256, SHA384 or AEAD
+
+### signature_algorithm
+Signature algorithm used to sign Certificate
+
+### heartbleed
+Denotes vulnerability to "Heartbleed" exploit
+
+### openssl_ccs_injection
+Denotes vulnerability to OpenSSL CCS Injection
