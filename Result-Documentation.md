@@ -156,3 +156,21 @@ Denotes host's support for starttls
 
 ### hosts[warnings]
 Any warnings generated while evaluating the MX (Mail Exchanger) record.
+
+
+## DMARC
+
+### record
+Domain-based Message Authentication, Reporting and Conformance (DMARC) record for domain
+
+### valid
+Denotes the validity of the domain's DMARC record
+
+### location
+Base domain corresponding to the DMARC record
+
+### warnings
+Any warnings generated while evaluating the DMARC record.
+
+### tags
+List of tags from the domain's DMARC record and corresponding values/info
