@@ -174,3 +174,27 @@ Any warnings generated while evaluating the DMARC record.
 
 ### tags
 List of tags from the domain's DMARC record and corresponding values/info
+
+
+## DKIM
+
+### t_value
+Indicates that the domain is configured for testing DKIM
+
+### txt_record
+DomainKeys Identified Email (DKIM) TXT record for domain
+
+### public_key_value
+Value of the Public Key within the DKIM TXT record
+
+### key_size
+Size of the Public Key in bits
+
+### key_type
+Type of Public Key in use (e.g. RSA)
+
+### public_key_modulus
+Result of performing modular division upon the Public Key
+
+### public_exponent
+Exponent derived from performing modular division upon the Public Key
