@@ -133,3 +133,26 @@ Explanation (Optional)
 
 ### parsed[all]
 Describes how to handle emails that do not match specified mechanisms
+
+## MX
+
+### hosts
+List of hosts responsible for the receival of email on behalf of the domain
+
+### hosts[preference]
+Numerical value indicating the preference of the host. The lowest value represents the most preferred host.
+
+### hosts[hostname]
+Hostname associated with the MX record
+
+### hosts[addresses]
+Address(es) associated with the MX record
+
+### hosts[tls]
+Denotes host's support for tls
+
+### hosts[starttls]
+Denotes host's support for starttls
+
+### hosts[warnings]
+Any warnings generated while evaluating the MX (Mail Exchanger) record.
