@@ -18,6 +18,10 @@
 
 * Feature branches should only encompass a single feature and be short lived (1-2 days) -- it is suggested that branches have been code reviewed before being squashed and merged, but feel free to use your discretion
 
+## Git Rebase
+
+* When squashing merging your PR into master check to see if it has fallen behind master in commits. If the new commits in master effects your new changes, rebase your branch off of master before squashing and merging.
+
 ## Schema Faker
 
 * [GraphQL Faker](https://github.com/APIs-guru/graphql-faker) will be used as a starting point to determine exactly what data the front end developers need from the API
