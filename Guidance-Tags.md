@@ -97,14 +97,12 @@ Notes:
 | ------ | ------ | ------ | ------ |
 | ssl1 | SSL-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
 | ssl2 | SSL-missing | Follow implementation guide | link |
-| ssl3 | SSL-bod-crypto | SSL/TLS implementation is not compliant with Binding Operational Directive. Follow guidance. | link |
-| ssl4 | SSL-rc4 | Accepted cipher list contains RC4 stream cipher, as prohibited by BOD 18-01 | link | 
-| ssl5 | SSL-3des | Accepted cipher list contains 3DES symmetric-key block cipher, as prohibited by BOD 18-01 | link | 
-| ssl6 | SSL-starttls | Domain implements STARTTLS (upgrading of insecure connections to encrypted connections using TLS) | link | 
-| ssl7 | SSL-acceptable-certificate | Certificate chain signed using SHA-256/SHA-384/AEAD | link | 
-| ssl8 | SSL-invalid-cipher | One or more ciphers in use are not compliant with guidelines | link | 
-| ssl9 | Vulnerability-heartbleed | Vulnerable to Heartbleed bug | link |
-| ssl10 | Vulnerability-ccs-injection | Vulnerable to OpenSSL CCS Injection | link |
+| ssl3 | SSL-rc4 | Accepted cipher list contains RC4 stream cipher, as prohibited by BOD 18-01 | link | 
+| ssl4 | SSL-3des | Accepted cipher list contains 3DES symmetric-key block cipher, as prohibited by BOD 18-01 | link | 
+| ssl5 | SSL-acceptable-certificate | Certificate chain signed using SHA-256/SHA-384/AEAD | link | 
+| ssl6 | SSL-invalid-cipher | One or more ciphers in use are not compliant with guidelines | link | 
+| ssl7 | Vulnerability-heartbleed | Vulnerable to Heartbleed bug | link |
+| ssl8 | Vulnerability-ccs-injection | Vulnerable to OpenSSL CCS Injection | link |
 
 **HTTPS**
 
