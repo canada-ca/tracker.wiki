@@ -12,51 +12,45 @@ After successful scanning, each individual "Scanner" Knative service will then s
 
 The technology stack in use consists of:
 
-Knative Serving - Cloud-native scanning services with configurable autoscaling (https://knative.dev/docs/serving/)
+[Knative Serving](https://knative.dev/docs/serving/) - Cloud-native scanning services with configurable autoscaling
 
-Gunicorn - Python WSGI server running on scanner deployments (https://gunicorn.org/)
+[Gunicorn](https://gunicorn.org/) - Python WSGI server running on scanner deployments
 
-Uvicorn - ASGI worker class providing asynchronous computation ability for scanner services (https://www.uvicorn.org/deployment/)
+[Uvicorn](https://www.uvicorn.org/deployment/) - ASGI worker class providing asynchronous computation ability for scanner services
 
-Flask - WSGI framework in use by queue services (https://flask.palletsprojects.com/en/1.1.x/)
+[Flask](https://flask.palletsprojects.com/en/1.1.x/) - WSGI framework in use by queue services
 
 ### Queues
 
-Redis - In-memory data structure store
-(https://redis.io/)
+[Redis](https://redis.io/) - In-memory data structure store
 
-RQ - Python library supporting the worker-handled queueing and processing of jobs
-(https://python-rq.org/)
+[RQ](https://python-rq.org/) - Python library supporting the worker-handled queueing and processing of jobs
 
 ### HTTPS Scanning
 
-HTTPS scanning functionality adapted and extended from pshtt
-(https://github.com/cisagov/pshtt)
+HTTPS scanning functionality adapted and extended from [pshtt](https://github.com/cisagov/pshtt)
 
 ### SSL Scanning
 
-sslyze - TLS/SSL scanning library 
-(https://github.com/nabla-c0d3/sslyze)
+[sslyze](https://github.com/nabla-c0d3/sslyze) - TLS/SSL scanning library 
 
 ### DNS Scanning
 
-checkdmarc - SPF/DMARC DNS record validator 
-(https://github.com/domainaware/checkdmarc)
+[checkdmarc](https://github.com/domainaware/checkdmarc) - SPF/DMARC DNS record validator 
 
-dkimpy - DKIM (DomainKeys Identified Mail) validation 
-(https://launchpad.net/dkimpy)
+[dkimpy](https://launchpad.net/dkimpy) - DKIM (DomainKeys Identified Mail) validation 
 
 ### Logging and Metrics
 
 Logging stack consists of 4 components:
 
-Prometheus (https://prometheus.io/)
+[Prometheus](https://prometheus.io/) - Metric exporting
 
-Promtail (https://grafana.com/docs/loki/latest/clients/promtail/)
+[Promtail](https://grafana.com/docs/loki/latest/clients/promtail/) - Log collection
 
-Loki (https://github.com/grafana/loki)
+[Loki](https://github.com/grafana/loki) - Log aggregation and storage
 
-Grafana (https://grafana.com/)
+[Grafana](https://grafana.com/) - Fully configurable monitoring dashboard
 
 
 ## API
