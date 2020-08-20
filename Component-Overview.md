@@ -23,28 +23,28 @@ Flask - WSGI framework in use by queue services (https://flask.palletsprojects.c
 ### Queues
 
 Redis - In-memory data structure store
-https://redis.io/
+(https://redis.io/)
 
 RQ - Python library supporting the worker-handled queueing and processing of jobs
-https://python-rq.org/
+(https://python-rq.org/)
 
 ### HTTPS Scanning
 
 HTTPS scanning functionality adapted and extended from pshtt
-https://github.com/cisagov/pshtt
+(https://github.com/cisagov/pshtt)
 
 ### SSL Scanning
 
 sslyze - TLS/SSL scanning library 
-https://github.com/nabla-c0d3/sslyze
+(https://github.com/nabla-c0d3/sslyze)
 
 ### DNS Scanning
 
 checkdmarc - SPF/DMARC DNS record validator 
-https://github.com/domainaware/checkdmarc
+(https://github.com/domainaware/checkdmarc)
 
 dkimpy - DKIM (DomainKeys Identified Mail) validation 
-https://launchpad.net/dkimpy
+(https://launchpad.net/dkimpy)
 
 ### Logging and Metrics
 
