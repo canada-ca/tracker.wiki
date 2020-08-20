@@ -20,6 +20,14 @@ Uvicorn - ASGI worker class providing asynchronous computation ability for scann
 
 Flask - WSGI framework in use by queue services (https://flask.palletsprojects.com/en/1.1.x/)
 
+### Queues
+
+Redis - In-memory data structure store
+https://redis.io/
+
+RQ - Python library supporting the worker-handled queueing and processing of jobs
+https://python-rq.org/
+
 ### HTTPS Scanning
 
 HTTPS scanning functionality adapted and extended from pshtt
