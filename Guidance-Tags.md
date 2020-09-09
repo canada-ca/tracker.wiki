@@ -80,17 +80,21 @@ Notes:
 | dkim12 | DKIM-value-invalid              | DKIM TXT record invalid                                                                    | [B.2.1 DKIM Records](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb21)                            |                                                                                                                                                                                                                 |
 | dkim13 | T-enabled                       | Testing enabled                                                                            | DKIM Flag t                                                                                                                             | As per [RFC section 3.6.1](https://tools.ietf.org/html/rfc6376#section-3.6.1), Testing flag t=y means Verifiers MUST treat messages as unsigned (i.e. DKIM is not enabled), so this flag should not be enabled. |
 
-**IP Address**
+**DMARC Aggregate**
 
 | tag_id | tag_name | guidance | ref_links
 | ------ | ------ | ------ | ------ |
-| ip1 | IP-spf-failed | IP address not authorized for envelope-from domain | DMARC summary / SPF record | 
-| ip2 | IP-spf-misaligned | SPF passed but header-from and envelope-from domains do not match | DMARC summary | 
-| ip3 | IP-spf-passed | DMARC passed with SPF | DMARC summary | 
-| ip4 | IP-dkim-failed | DKIM signature verification failed | DMARC summary |
-| ip5 | IP-dkim-misaligned | DKIM passed but DKIM header and envelope-from domains do not match | DMARC summary |
-| ip6 | IP-dkim-passed | DMARC passed with DKIM | DMARC summary |
- 
+| agg-spf1 | agg-spf-no-record | No SPF record for envelope-from domain | SPF record |
+| agg-spf2 | agg-spf-invalid | SPF record is invalid | SPF record |
+| agg-spf3 | agg-spf-failed | IP address not authorized for envelope-from or header-from domain | SPF record | 
+| agg-spf4 | agg-spf-mismatch | Header-from and envelope-from are different public domains |  |
+| agg-spf5 | agg-spf-strict | Header-from and envelope-from domains are not strictly aligned | DMARC record | 
+|  agg-dkim1| agg-dkim-unsigned | No DKIM signature was applied |  |
+| agg-dkim2 | agg-dkim-invalid | DKIM record is invalid | DKIM record |
+| agg-dkim3 | agg-dkim-failed | DKIM signature verification failed | DKIM record |
+| agg-dkim4 | agg-dkim-mismatch | DKIM header and envelope-from are different public domains |  |
+| agg-dkim5 | agg-dkim-strict | DKIM header and envelope-from are not strictly aligned | DMARC record
+
 **SSL**
 
 | tag_id | tag_name | guidance | ref_links
