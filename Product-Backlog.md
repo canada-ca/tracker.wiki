@@ -5,3 +5,5 @@
 * webauthn integration
 * Scoring
 * Results Filter
+* Version checking (NGINX/CMSes, etc...)
+* Analyst "workflow" section
