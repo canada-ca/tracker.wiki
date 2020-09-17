@@ -115,7 +115,7 @@ Notes:
 | https1 | HTTPS-GC | Government of Canada domains subject to TBS guidelines | [ITPIN 2018-01](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html) | 
 | https2 | HTTPS-missing | Follow implementation guide | [6.1 Direction](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html#toc6) |
 | https3 | HTTPS-downgraded | Canonical HTTPS endpoint internally redirects to HTTP. Follow guidance. | [6.1.1 Direction](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html#toc6) |
-| https4 | HTTPS-bad-chain | HTTPS certificate chain is invalid | link | 
+| https4 | HTTPS-bad-chain | HTTPS certificate chain is invalid | [6.1.3 Direction](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html#toc6)  | 
 | https5 | HTTPS-bad-hostname | HTTPS endpoint failed hostname validation | link | 
 | https6 | HTTPS-not-enforced | Domain does not enforce HTTPS | link |
 | https7 | HTTPS-weakly-enforced | Domain does not default to HTTPS | link | 
