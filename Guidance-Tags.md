@@ -17,6 +17,7 @@ External Links
 * [CCCS DMARC Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
 * [DMARC RFC](https://tools.ietf.org/html/rfc7489)
 * [HTTPS ITPIN](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html)
+* [HTTPS Everywhere Wiki](https://wiki.gccollab.ca/GC_HTTPS_Everywhere)
 
 Notes:
 * dmarc4 / Pct-100 also applied if pct tag is missing
