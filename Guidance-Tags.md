@@ -98,10 +98,10 @@ Notes:
 
 **SSL**
 
-| tag_id | tag_name | guidance | ref_links
-| ------ | ------ | ------ | ------ |
-| ssl1 | SSL-GC | Government of Canada domains subject to TBS guidelines | IT PIN | 
-| ssl2 | SSL-missing | Follow implementation guide | link |
+| tag_id | tag_name | guidance | ref_links | ref_technical
+| ------ | ------ | ------ | ------ | -------------|
+| ssl1 | SSL-GC | Government of Canada domains subject to TBS guidelines | [ITPIN 2018-01](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html) | 
+| ssl2 | SSL-missing | Follow implementation guide | [6.1.3 Direction](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html#toc6) |
 | ssl3 | SSL-rc4 | Accepted cipher list contains RC4 stream cipher, as prohibited by BOD 18-01 | link | 
 | ssl4 | SSL-3des | Accepted cipher list contains 3DES symmetric-key block cipher, as prohibited by BOD 18-01 | link | 
 | ssl5 | SSL-acceptable-certificate | Certificate chain signed using SHA-256/SHA-384/AEAD | link | 
