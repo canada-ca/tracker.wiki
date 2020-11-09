@@ -64,6 +64,8 @@ Notes:
 | spf9   | ALL-redirect  | Uses redirect tag with All                             | link                                                                                                                       | [RFC 6.1.  redirect: Redirected Query](https://tools.ietf.org/html/rfc7208#section-6.1) |
 | spf10  | A-all         | Follow implementation guide                            | [B.1.1 SPF Records](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb11)                |                                                                                         |
 | spf11  | INCLUDE-limit | More than 10 lookups - Follow implementation guide     | [B.1.3 DNS Lookup Limit](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb13)           | [RFC 4.6.4.  DNS Lookup Limits](https://tools.ietf.org/html/rfc7208#section-4.6.4)      |
+|
+| spf12  | SPF-valid     | SPF record is properly formed             | [Implementation Guide](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
 
 **DKIM**
 
