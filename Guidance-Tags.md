@@ -46,8 +46,8 @@ Notes:
 | dmarc20 | PCT-none-exists   | PCT should be 100, or not included, if p=none                   | link                                                                                                                                                                      | [RFC 6.3.  General Record Format, PCT](https://tools.ietf.org/html/rfc7489#section-6.3)                                                                                                                        |
 | dmarc21 | PCT-0             | Policy applies to no part of mailflow - irregular config        | [B.3.1 DMARC Records](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb31)                                                             | pct=0 will use the next lower level of enforcement and may result in irregular mail flow if parsed incorrectly (p=quarantine; pct=0 should be 'none' but mail agents may process messages based on Quarantine) |
 | dmarc22 | CNAME-DMARC       | Domain uses potentially-outsourced DMARC service                | link                                                                                                                                                                      | [RFC 7.1.  Verifying External Destinations](https://tools.ietf.org/html/rfc7489#section-7.1)                                                                                                                   | 
-| dmarc23 | DMARC-valid       | DMARC record is properly formed                                 | link
-|
+| dmarc23 | DMARC-valid       | DMARC record is properly formed                                 | [Implementation Guide](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
+
 
 **SPF**
 
