@@ -1,17 +1,67 @@
 **DMARC**
 
-Stage1 - Assess
-* No tags necessary
+Annex A of the Canadian Centre for Cyber Security's [Email Domain Protection Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection) describes a four step implementation plan for proper configuration of DMARC. The following is a list of guidance tags required to attain each stage. Requirements are inherited by subsequent stages unless contradicted by new requirements.
 
-Stage2 - Deploy
-* Must have dmarc1, dmarc4
+Stage 1 - Assess
+* No tags required
 
-Stage3 - Enforce
-* Must have dmarc2
+Stage 2 - Deploy
+* Must have: 
+    * dmarc4
+    * dmarc17
+    * dmarc20
+    * dmarc23
+* Must **not** have:
+    * dmarc2
+    * dmarc3
+    * dmarc5
+    * dmarc6
+    * dmarc12
+    * dmarc16
+    * dmarc18
+    * dmarc19
 
-Stage4 - Maintain
-* Must have dmarc3, dmarc4, dmarc8
-* Cannot have dmarc1, dmarc2, dmarc5, dmarc9
+
+Stage 3 - Enforce
+* Must have: 
+    * spf7 OR spf8
+    * spf12
+    * dkim7 OR dkim8
+* Must **not** have:
+    * spf2
+    * spf3
+    * spf4
+    * spf5
+    * spf6
+    * spf10
+    * spf11
+    * dkim2
+    * dkim5
+    * dkim6
+    * dkim9
+    * dkim10
+    * dkim11
+    * dkim12
+    * dkim13
+    * dkim14
+
+Stage 4 - Maintain
+* Must have: 
+    * dmarc6
+    * dmarc7
+    * dmarc19
+    * dmarc23
+* Must **not** have:
+    * dmarc2
+    * dmarc3
+    * dmarc4
+    * dmarc9
+    * dmarc12
+    * dmarc16
+    * dmarc17
+    * dmarc20
+    * dmarc21
+
 
 External Links
 * [CCCS DMARC Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
@@ -24,7 +74,7 @@ Notes:
 
 | tag_id  | tag_name          | guidance                                                        | ref_links_guide                                                                                                                                                           | ref_links_technical                                                                                                                                                                                            |
 |---------|-------------------|-----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| dmarc1  | DMARC-GC          | Government of Canada domains subject to TBS guidelines          | IT PIN                                                                                                                                                                    |                                                                                                                                                                                                                |
+| dmarc1  | DMARC-GC          | Government of Canada domains subject to TBS guidelines          | ITPIN                                                                                                                                                                    |                                                                                                                                                                                                                |
 | dmarc2  | DMARC-missing     | Follow implementation guide                                     | [A.2.3 Deploy Initial DMARC record](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna23)                                               |                                                                                                                                                                                                                |
 | dmarc3  | P-missing         | Follow implementation guide                                     | [A.2.3 Deploy Initial DMARC record](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna23)                                               |                                                                                                                                                                                                                |
 | dmarc4  | P-none            | Follow implementation guide                                     | [A.3.5 Monitor DMARC Reports and Correct Misconfigurations](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna35)                       | [RFC 6.3.  General Record Format, P](https://tools.ietf.org/html/rfc7489#section-6.3)                                                                                                                          |
@@ -53,7 +103,7 @@ Notes:
 
 | tag_id | tag_name      | guidance                                               | ref_links_guide                                                                                                            | ref_links_technical                                                                     |
 |--------|---------------|--------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| spf1   | SPF-GC        | Government of Canada domains subject to TBS guidelines | IT PIN                                                                                                                     |                                                                                         |
+| spf1   | SPF-GC        | Government of Canada domains subject to TBS guidelines | ITPIN                                                                                                                     |                                                                                         |
 | spf2   | SPF-missing   | Follow implementation guide                            | [A.3.3 Deploy SPF for All Domains](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna33) |                                                                                         |
 | spf3   | SPF-bad-path  | SPF implemented in incorrect subdomain                 | [B.1.1 SPF Records](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb11)                |                                                                                         |
 | spf4   | ALL-missing   | Follow implementation guide                            | [B.1.1 SPF Records](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb11)                |                                                                                         |
@@ -70,7 +120,7 @@ Notes:
 
 | tag_id | tag_name                        | guidance                                                                                   | ref_links_guide                                                                                                                         | ref_links_technical                                                                                                                                                                                             |
 |--------|---------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| dkim1  | DKIM-GC                         | Government of Canada domains subject to TBS guidelines                                     | IT PIN                                                                                                                                  |                                                                                                                                                                                                                 |
+| dkim1  | DKIM-GC                         | Government of Canada domains subject to TBS guidelines                                     | ITPIN                                                                                                                                  |                                                                                                                                                                                                                 |
 | dkim2  | DKIM-missing                    | Follow implementation guide                                                                | [A.3.4 Deploy DKIM for All Domains and Senders](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna34) |                                                                                                                                                                                                                 |
 | dkim3  | DKIM-missing-mx-O365            | DKIM record missing but MX uses O365. Follow cloud-specific guidance                       | [3.2.2 Third Parties and DKIM](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a322)                    | https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/use-dkim-to-validate-outbound-email?view=o365-worldwide                                                                             |
 | dkim4  | DKIM-missing-O365-misconfigured | DKIM CNAMEs do not exist, but MX points to *.onmicrosoft.com and SPF record includes O365. | [3.2.2 Third Parties and DKIM](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a322)                    | https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/use-dkim-to-validate-outbound-email?view=o365-worldwide                                                                             |
