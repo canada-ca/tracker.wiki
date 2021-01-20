@@ -50,14 +50,9 @@ Stage 4 - Maintain
     * dmarc6
     * dmarc7
     * dmarc19
-    * dmarc23
 * Must **not** have:
-    * dmarc2
-    * dmarc3
     * dmarc4
     * dmarc9
-    * dmarc12
-    * dmarc16
     * dmarc17
     * dmarc20
     * dmarc21
