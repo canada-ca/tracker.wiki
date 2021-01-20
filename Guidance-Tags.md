@@ -2,62 +2,6 @@
 
 Annex A of the Canadian Centre for Cyber Security's [Email Domain Protection Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection) describes a four step implementation plan for proper configuration of DMARC. The following is a list of guidance tags required to attain each stage. Requirements are inherited by subsequent stages unless contradicted by new requirements.
 
-Stage 1 - Assess
-* No tags required
-
-Stage 2 - Deploy
-* Must have: 
-    * dmarc4
-    * dmarc17
-    * dmarc20
-    * dmarc23
-* Must **not** have:
-    * dmarc2
-    * dmarc3
-    * dmarc5
-    * dmarc6
-    * dmarc12
-    * dmarc16
-    * dmarc18
-    * dmarc19
-
-
-Stage 3 - Enforce
-* Must have: 
-    * spf7 OR spf8
-    * spf12
-    * dkim7 OR dkim8
-* Must **not** have:
-    * spf2
-    * spf3
-    * spf4
-    * spf5
-    * spf6
-    * spf10
-    * spf11
-    * dkim2
-    * dkim5
-    * dkim6
-    * dkim9
-    * dkim10
-    * dkim11
-    * dkim12
-    * dkim13
-    * dkim14
-
-Stage 4 - Maintain
-* Must have: 
-    * dmarc6
-    * dmarc7
-    * dmarc19
-* Must **not** have:
-    * dmarc4
-    * dmarc9
-    * dmarc17
-    * dmarc20
-    * dmarc21
-
-
 External Links
 * [CCCS DMARC Implementation Guidance](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection)
 * [DMARC RFC](https://tools.ietf.org/html/rfc7489)
