@@ -21,11 +21,10 @@ docker run -d -p=8529:8529 --env-file arangodb.env --name=arango arangodb
 For backup and development purposes it is sometimes desirable to have a copy of the production data. Production data has all the variablilty the real world produces and is super useful from time to time to test various scripts.
 If you need a copy of the Tracker database this is how to do it.
 
-Since the database is never exposed to the outside world, we need to forward the [ArangoDB port](https://www.arangodb.com/docs/stable/programs-arangod-server.html#managing-endpoints) to your local machine with kubectl's [`port-forward`](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/) command.
-The name of the pod will vary, but tab completion will tell you what it is. (You did [set up tab completion](https://kubernetes.io/docs/tasks/tools/install-kubectl/#enabling-shell-autocompletion) didn't you?)
+Since the database is never exposed to the outside world, we need to forward the [ArangoDB service port](https://www.arangodb.com/docs/stable/programs-arangod-server.html#managing-endpoints) to your local machine with kubectl's [`port-forward`](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/) command.
 
 ```
-kubectl port-forward -n db arangodb-sngl-sj4vwbfo-436c54 8529:8529
+kubectl port-forward -n db svc/arangodb 8529:8529
 ```
 
 That port forwarding means I can now treat the Arango on GKE like it's running locally, which means we can now use the [`arangodump`](https://www.arangodb.com/docs/3.7/programs-arangodump.html) tool.
