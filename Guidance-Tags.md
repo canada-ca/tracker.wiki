@@ -75,18 +75,18 @@ Notes:
 
 **DMARC Aggregate**
 
-| tag_id | tag_name | guidance | ref_links
-| ------ | ------ | ------ | ------ |
-| agg-spf1 | agg-spf-no-record | No SPF record for envelope-from domain | SPF record |
-| agg-spf2 | agg-spf-invalid | SPF record is invalid | SPF record |
-| agg-spf3 | agg-spf-failed | IP address not authorized for envelope-from or header-from domain | SPF record | 
-| agg-spf4 | agg-spf-mismatch | Header-from and envelope-from are different public domains |  |
-| agg-spf5 | agg-spf-strict | Header-from and envelope-from domains are not strictly aligned | DMARC record | 
-|  agg-dkim1| agg-dkim-unsigned | No DKIM signature was applied |  |
-| agg-dkim2 | agg-dkim-invalid | DKIM record is invalid | DKIM record |
-| agg-dkim3 | agg-dkim-failed | DKIM signature verification failed | DKIM record |
-| agg-dkim4 | agg-dkim-mismatch | DKIM header and envelope-from are different public domains |  |
-| agg-dkim5 | agg-dkim-strict | DKIM header and envelope-from are not strictly aligned | DMARC record
+| tag_id | tag_name | guidance | ref_links_guide | ref_links_technical
+| ------ | ------ | ------ | ------ | ------ |
+| agg1 | agg-spf-no-record | No SPF record for envelope-from domain | [A.3.3 Deploy SPF for All Domains](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna33) | [RFC 7208 (SPF), 3 SPF Records](https://tools.ietf.org/html/rfc7208#section-3)
+| agg2 | agg-spf-invalid | SPF record is invalid | [B.1 SPF](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb1) | [RFC 7208 (SPF), 3 SPF Records](https://tools.ietf.org/html/rfc7208#section-3)
+| agg3 | agg-spf-failed | IP address not authorized for envelope-from or header-from domain | [B.1 SPF](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb1) | [RFC 7208 (SPF), 2.6 Reults of Evaluation](https://tools.ietf.org/html/rfc7208#section-2.6)
+| agg4 | agg-spf-mismatch | Header-from and envelope-from are different public domains | [2.4.1 DMARC Validation](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a241) | [RFC 7489 (DMARC), 3.1 Identifier Alignment](https://tools.ietf.org/html/rfc7489#section-3.1)
+| agg5 | agg-spf-strict | Header-from and envelope-from domains are not strictly aligned | [2.4.1 DMARC Validation](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a241) | [RFC 7489 (DMARC), 3.1 Identifier Alignment](https://tools.ietf.org/html/rfc7489#section-3.1)
+| agg6| agg-dkim-unsigned | No DKIM signature was applied | [A.3.4 Deploy DKIM for All Domains and Senders](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#anna34) |[RFC 6376 (DKIM)](https://tools.ietf.org/html/rfc6376)
+| agg7 | agg-dkim-invalid | DKIM record is invalid | [B.2 DKIM](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb2) | [RFC 6376 (DKIM), 7.5 _domainkey DNS TXT Resource Record Tag Specifications](https://tools.ietf.org/html/rfc6376#section-7.5)
+| agg8 | agg-dkim-failed | DKIM signature verification failed | [B.2 DKIM](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#annb2) | [RFC 6376 (DKIM), 6 Verifier Actions](https://tools.ietf.org/html/rfc6376#section-6)
+| agg9 | agg-dkim-mismatch | DKIM header and envelope-from are different public domains | [2.4.1 DMARC Validation](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a241) | [RFC 7489 (DMARC), 3.1 Identifier Alignment](https://tools.ietf.org/html/rfc7489#section-3.1)
+| agg10 | agg-dkim-strict | DKIM header and envelope-from are not strictly aligned | [2.4.1 DMARC Validation](https://cyber.gc.ca/en/guidance/implementation-guidance-email-domain-protection#a241) | [RFC 7489 (DMARC), 3.1 Identifier Alignment](https://tools.ietf.org/html/rfc7489#section-3.1)
 
 **SSL**
 
