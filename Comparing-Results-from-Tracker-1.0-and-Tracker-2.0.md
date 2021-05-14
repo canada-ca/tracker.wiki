@@ -1,5 +1,3 @@
-# Comparing Results from Tracker 1.0 and Tracker 2.0
-
 Tracker 1.0 focused on HTTPS/SSL configuration so this comparison concerns only web results.
 
 ## Domains
