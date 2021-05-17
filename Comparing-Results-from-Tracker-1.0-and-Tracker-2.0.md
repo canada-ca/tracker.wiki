@@ -5,8 +5,7 @@ Tracker 1.0 focused on HTTPS/SSL configuration so this comparison concerns only 
 Tracker 1.0 has results for around 3000 domains, while at this time Tracker 2.0 is monitoring 194. There are 136 domains for which both have results. When looking at 4 key metrics (HTTPS enforcement, use of HSTS, use of weak cipher suites, and certificate validity), 69 of these domains have differing results between the two.
 
 ## HTTPS Enforcement
-There are 4 domains for which the two versions of Tracker differ on detection of HTTPS enforcement.
-WIP
+There are 4 domains for which the two versions of Tracker differ on detection of HTTPS enforcement. 3 of the differences are a result of Tracker 2.0 having a stricter definition of what it means to "enforce" HTTPS (less tolerant of redirects). The remaining domain was a match until 13/05/2021, when it became unreachable to Tracker 2.0's scanners. This issue is being investigated. 
 
 ## HSTS
 There are 5 domains for which the two versions of Tracker differ on detection of HSTS implementation.
