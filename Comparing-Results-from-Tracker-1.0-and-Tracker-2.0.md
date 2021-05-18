@@ -1,6 +1,6 @@
 Tracker 1.0 focused on HTTPS/SSL configuration so this comparison concerns only web results.
 
-## Domains
+# Domains
 
 Tracker 1.0 has results for around 3000 domains, while at this time Tracker 2.0 is monitoring 194. There are 136 domains for which both have results. When looking at 4 key metrics (HTTPS enforcement, use of HSTS, use of weak cipher suites, and certificate validity), 69 of these domains have differing results between the two.
 
@@ -19,3 +19,8 @@ Validation of cipher suite detection was performed with [SSL Labs](https://www.s
 Note: Although documentation is unclear, it appears Tracker 1.0 only evaluates the signature algorithm used on a domain's certificate. Tracker 2.0 primarily relies on this as well, although it does add checks for expired or self signed certs. Per guidance, it is also required to check if a certificate has been revoked and if the name on the certificate matches the domain request. 
 
 There are 32 domains for which the two versions of Tracker differ on detection of certificate validity. WIP
+
+# ITPIN 2018-01 Compliance Determination
+Both versions of Tracker are intended to monitor compliance with this ITPIN on HTTPS implementation. Tracker 2.0 differs in the determination of compliance in that it deems a domain non-compliant if it does not implement [HSTS preload](https://hstspreload.org/). This is in line with best practices but is not mentioned in the relevant policy documents so it should not be used to determine compliance status. This issue will be fixed shortly.
+
+Since a domain is compliant if it is passing in the above metrics, Tracker 2.0's more accurate detection of weak ciphers and certificate issues will mean fewer domains are considered compliant.
