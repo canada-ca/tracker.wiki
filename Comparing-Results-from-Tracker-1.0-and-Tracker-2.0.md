@@ -22,10 +22,6 @@ Note: Although documentation is unclear, it appears Tracker 1.0 only evaluates t
 
 There are 32 domains for which the two versions of Tracker differ on detection of certificate validity. WIP
 
-## Conclusions
-
-On detection of weak ciphers, there were 40 cases where Tracker 1.0 falsely detected that domains did not use weak ciphers and 2 domains where it falsely detected that weak ciphers were in use. If this sample of 136 domains is representative of overall performance, Tracker 1.0 has a false negative rate of around 29.5% and a false positive rate of around 1.5% with respect to detection of weak ciphers. This suggests Tracker 1.0 has wrongly detected no weak ciphers in use for approximately 890 domains when extrapolating to its full set of 3038 monitored domains. It should however be noted that our sample of 136 domains is not only somewhat small compared to the population but also not randomly selected. Nevertheless, this demonstrates that Tracker 2.0 is significantly more trustworthy in detecting the use of non-compliant cipher suites.
-
 # ITPIN 2018-01 Compliance Determination
 Both versions of Tracker are intended to monitor compliance with this ITPIN on HTTPS implementation. Tracker 2.0 differs in the determination of compliance in that it deems a domain non-compliant if it does not implement [HSTS preload](https://hstspreload.org/). This is in line with best practices but is not mentioned in the relevant policy documents so it should not be used to determine compliance status. This issue will be fixed shortly.
 
