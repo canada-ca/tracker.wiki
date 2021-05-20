@@ -4,7 +4,7 @@ Validation of results was performed with the SSL Labs [server tester](https://ww
 
 
 # Domains
-Tracker 1.0 (via https-everywhere.canada.ca) has results for around 3000 domains, while at this time Tracker 2.0 is monitoring 194. There are 136 domains for which both have results. When looking at 4 key metrics (HTTPS enforcement, use of HSTS, use of weak cipher suites, and certificate validity), 69 of these domains have differing results between the two.
+Tracker 1.0 (via https-everywhere.canada.ca) has results for around 3000 domains, while at this time Tracker 2.0 is monitoring 194. There are 136 domains for which both have results. When looking at 4 key metrics (HTTPS enforcement, use of HSTS, use of weak cipher suites, and certificate validity), 70 of these domains have differing results between the two.
 
 ## HTTPS Enforcement
 There are 4 domains for which the two versions of Tracker differ on detection of HTTPS enforcement. 3 of the differences are a result of Tracker 2.0 having a stricter definition of what it means to "enforce" HTTPS (less tolerant of redirects). The remaining domain was a match until 13/05/2021, when it became unreachable to Tracker 2.0's scanners. This issue is being investigated. 
@@ -20,9 +20,11 @@ If this sample of 136 domains is representative of overall performance, Tracker 
 ## Certificates
 Note: Although documentation is unclear, it appears Tracker 1.0 only evaluates the signature algorithm used on a domain's certificate. Tracker 2.0 primarily relies on this as well, although it does add checks for expired or self signed certs. Per guidance, it is also required to check if a certificate has been revoked and if the name on the certificate matches the domain request. 
 
-There are 32 domains for which the two versions of Tracker differ on detection of certificate validity. WIP
+There are 33 domains for which the two versions of Tracker differ on detection of certificate validity. In 11 cases Tracker 2.0 was correct in detecting no issues (within the metrics scanned) where Tracker 1.0 falsely detected problems. In 12 cases Tracker 2.0 correctly found issues where 1.0 did not due to improved detection of incomplete cert chains. 4 domains, all belonging to the same organization, are unreachable seemingly only to Tracker 2.0's scanners. This issue is under investigation. The remaining 6 were unreachable for verification.
+
+With the same disclaimers as above, this suggests Tracker 1.0 has a false negative rate of around 8.8% and a false positive rate of 8.1%, corresponding to approximately 270 and 240 domains, respectively, across 1.0's 3038 monitored domains.
 
 # ITPIN 2018-01 Compliance Determination
-Both versions of Tracker are intended to monitor compliance with this ITPIN on HTTPS implementation. Tracker 2.0 differs in the determination of compliance in that it deems a domain non-compliant if it does not implement [HSTS preload](https://hstspreload.org/). This is in line with best practices but is not mentioned in the relevant policy documents so it should not be used to determine compliance status. This issue will be fixed shortly.
+Both versions of Tracker are intended to monitor compliance with the [ITPIN](https://www.canada.ca/en/government/system/digital-government/modern-emerging-technologies/policy-implementation-notices/implementing-https-secure-web-connections-itpin.html) on HTTPS implementation. Tracker 2.0 differs in the determination of compliance in that it deems a domain non-compliant if it does not implement [HSTS preload](https://hstspreload.org/). This is in line with best practices but is not mentioned in the relevant policy documents so it should not be used to determine compliance status. This issue will be fixed shortly.
 
 Since a domain is compliant if it is passing in the above metrics, Tracker 2.0's more accurate detection of weak ciphers and certificate issues will mean fewer domains are considered compliant.
