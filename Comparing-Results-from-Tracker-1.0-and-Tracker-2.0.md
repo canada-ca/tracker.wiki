@@ -9,8 +9,10 @@ Tracker 1.0 (via https-everywhere.canada.ca) has results for around 3000 domains
 ## HTTPS Enforcement
 There are 4 domains for which the two versions of Tracker differ on detection of HTTPS enforcement. 3 of the differences are a result of Tracker 2.0 having a stricter definition of what it means to "enforce" HTTPS (less tolerant of redirects). The remaining domain was a match until 13/05/2021, when it became unreachable to Tracker 2.0's scanners. This issue is being investigated. 
 
+This result is not especially notable because all of the domains that could be checked still redirect to HTTPS as required and so could be said to enforce HTTPS. Tracker 2.0's HTTPS criteria should be modified to consider them compliant while still providing feedback that the redirect could be performed in a manner better aligned with best practices.
+
 ## HSTS
-There are 5 domains for which the two versions of Tracker differ on detection of HSTS implementation. In 3 of these cases Tracker 2.0 was unambiguously correct. Of the remaining two domains, one produced different results when checking for HSTS with different methods and the other is the unreachable domain mentioned above.
+There are 5 domains for which the two versions of Tracker differ on detection of HSTS implementation. In 3 of these cases Tracker 2.0 was unambiguously correct, with Tracker 1.0 reporting one false negative and two false positives (a positive result meaning detection of non-compliance). Of the remaining two domains, one produced different results when checking for HSTS with different methods and the other is the unreachable domain mentioned above.
 
 ## Weak Cipher Suites
 There are 44 domains for which the two versions of Tracker differ on detection of weak cipher suites in use. In 40 out of 44 cases Tracker 2.0 successfully detected the use of weak ciphers where 1.0 did not. Of the remaining 4, 2 were domains Tracker 1.0 falsely detected as using weak ciphers when they were not, and 2 domains were unreachable.
