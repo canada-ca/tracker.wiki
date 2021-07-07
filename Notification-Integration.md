@@ -36,9 +36,9 @@ Government of Canada
 
 NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
-Bonjour ([user]),
+Bonjour ((user)),
 
-Le ([tfa _code]) est votre code d’authentification pour ouvrir une session dans le Système de suivi. 
+Le ((tfa _code)) est votre code d’authentification pour ouvrir une session dans le Système de suivi. 
 
 Système de suivi du GC 
 Gouvernement du Canada
@@ -82,7 +82,7 @@ Government of Canada
 
 **Subject**:
 ```
-SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ([organization_name])
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ((organization_name))
 ```
 **Message**:
 ```
@@ -90,7 +90,7 @@ NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
 Bonjour ((display_name)),
 
-Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ([organization_name]) sur le Système de suivi du GC.
+Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ((organization_name)) sur le Système de suivi du GC.
 
 Cependant, nous n’avons pas été en mesure de trouver un compte associé à votre adresse de courriel. 
 
@@ -130,7 +130,7 @@ Government of Canada
 
 **Subject**:
 ```
-SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ([organization_name])
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ((organization_name))
 ```
 **Message**:
 ```
@@ -138,7 +138,7 @@ NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
 Bonjour ((display_name)),
 
-Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ([organization_name]) sur le Système de suivi du GC.
+Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ((organization_name)) sur le Système de suivi du GC.
 
 La prochaine fois que vous ouvrez une session, vous pourrez voir les détails de cette organisation.
 
@@ -194,9 +194,9 @@ SYSTÈME DE SUIVI DU GC – NOTIFICATION – Réinitialisation du mot de passe d
 ```
 NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
-Bonjour ([user]),
+Bonjour ((user)),
 
-Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : ([password_reset_url])
+Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : ((password_reset_url))
 
 Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
 
