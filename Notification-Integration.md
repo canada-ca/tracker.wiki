@@ -69,9 +69,7 @@ This is a notification email informing you that you have been invited to ((organ
 
 However, we have not been able to find an account with your email. 
 
-Please follow the link within 24 hours of receiving this email to create an account. You will be assigned to this organization upon account creation.
-
-((create_account_link))
+Please follow the [link](((create_account_link))) within 24 hours of receiving this email to create an account. You will be assigned to this organization upon account creation.
 
 GC Tracker 
 Government of Canada 
@@ -94,11 +92,9 @@ Le présent courriel de notification a pour but de vous informer que vous avez r
 
 Cependant, nous n’avons pas été en mesure de trouver un compte associé à votre adresse de courriel. 
 
-Veuillez cliquer sur le lien dans les 24 heures suivant la réception du présent courriel pour créer votre compte. Vous ferez partie de cette organisation 
+Veuillez cliquer sur le [lien](((create_account_link))) dans les 24 heures suivant la réception du présent courriel pour créer votre compte. Vous ferez partie de cette organisation 
 
 lorsque votre compte sera créé.
-
-((create_account_link))
 
 Système de suivi du GC 
 Gouvernement du Canada
@@ -175,7 +171,7 @@ GC TRACKER NOTIFICATION
 
 Hi ((user)),
 
-To reset your GC Tracker account password please follow the provided link: ((password_reset_url))
+To reset your GC Tracker account password please follow the provided link: [Reset Password](((password_reset_url)))
 
 Please note the above link will be valid for the next 24 hours.
 
@@ -196,7 +192,7 @@ NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
 Bonjour ((user)),
 
-Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : ((password_reset_url))
+Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : [Réinitialisation du mot de passe](((password_reset_url)))
 
 Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
 
@@ -215,7 +211,7 @@ GC TRACKER – NOTIFICATION – Tracker Account Verification
 ```
 Hi ((user)),
 
-To verify your email address please follow the provided link: ((verify_email_url))
+To verify your email address please follow the provided link: [Verify Email](((verify_email_url)))
 
 Please note the above link will be valid for 24 hours. 
 
@@ -236,7 +232,7 @@ NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
 Bonjour ((user)),
 
-Pour vérifier votre adresse de courriel, veuillez cliquer sur le lien fourni: ((verify_email_url))
+Pour vérifier votre adresse de courriel, veuillez cliquer sur le lien fourni: [Vérification de compte](((verify_email_url)))
 
 Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
 
