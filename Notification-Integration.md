@@ -19,19 +19,29 @@ Tracker relies on [Notification](https://notification.canada.ca/) to send emails
 
 **Subject**:
 ```
-Authenticate | Authentifier
+Authenticate | Système de suivi du GC – NOTIFICATION – Authentification
 ```
 **Message**:
 ```
-Hello ((user))
+GC TRACKER NOTIFICATION
+
+Hi ((user)),
 
 ((tfa_code)) is your authentication code to log in to Tracker.
 
+GC Tracker
+Government of Canada
+
 ---
 
-Bonjour ((user)),
+NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
-((tfa_code))  est votre code d'authentification pour vous connecter à Suivi.
+Bonjour ([user]),
+
+Le ([tfa _code]) est votre code d’authentification pour ouvrir une session dans le Système de suivi. 
+
+Système de suivi du GC 
+Gouvernement du Canada
 ```
 ---
 #### Authenticate Security Code - Text
@@ -47,23 +57,24 @@ Bonjour ((user)),
 
 **Subject**:
 ```
-You have been invited to ((organization_name))
+GC TRACKER – NOTIFICATION – You have been invited to ((organization_name))
 ```
 **Message**:
 ```
-Hello ((display_name)),
+GC TRACKER NOTIFICATION
 
-This is a notification email informing you that you have been invited to ((organization_name)).
+Hi ((display_name)),
+
+This is a notification email informing you that you have been invited to ((organization_name)) on GC Tracker.
 
 However, we have not been able to find an account with your email. 
 
-Please follow the link below to create an account. You will be assigned to this organization upon account creation.
+Please follow the link within 24 hours of receiving this email to create an account. You will be assigned to this organization upon account creation.
 
 ((create_account_link))
 
-Thanks,
-
-Tracker Team
+GC Tracker 
+Government of Canada 
 ```
 ---
 #### Organization Invite Create Account (FR) - Email
@@ -71,23 +82,26 @@ Tracker Team
 
 **Subject**:
 ```
-Vous avez été invité à ((organization_name))
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ([organization_name])
 ```
 **Message**:
 ```
+NOTIFICATION DU SYSTÈME DE SUIVI DU GC
+
 Bonjour ((display_name)),
 
-Ceci est un courriel de notification vous informant que vous avez été invité au ((organization_name)).
+Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ([organization_name]) sur le Système de suivi du GC.
 
-Cependant, nous n'avons pas été en mesure de trouver un compte avec votre adresse électronique. 
+Cependant, nous n’avons pas été en mesure de trouver un compte associé à votre adresse de courriel. 
 
-Veuillez suivre le lien ci-dessous pour créer un compte. Vous serez affecté à cette organisation dès la création de votre compte.
+Veuillez cliquer sur le lien dans les 24 heures suivant la réception du présent courriel pour créer votre compte. Vous ferez partie de cette organisation 
+
+lorsque votre compte sera créé.
 
 ((create_account_link))
 
-Merci beaucoup,
-
-Équipe Suivi
+Système de suivi du GC 
+Gouvernement du Canada
 ```
 ---
 #### Organization Invite Notification (EN) - Email
@@ -95,19 +109,20 @@ Merci beaucoup,
 
 **Subject**:
 ```
-You have been invited to ((organization_name))
+GC TRACKER – NOTIFICATION – You have been invited to ((organization_name))
 ```
 **Message**:
 ```
-Hello ((display_name)),
+GC TRACKER NOTIFICATION
 
-This is a notification email informing you that you have been invited to ((organization_name)).
+Hi ((display_name)),
+
+This is a notification email informing you that you have been invited to ((organization_name)) on GC Tracker.
 
 The next time you log in you will be able to see that organization's details.
 
-Thanks,
-
-Tracker Team
+GC Tracker
+Government of Canada 
 ```
 ---
 #### Organization Invite Notification (FR) - Email
@@ -115,19 +130,20 @@ Tracker Team
 
 **Subject**:
 ```
-Vous avez été invité à ((organization_name))
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vous avez reçu une invitation de ([organization_name])
 ```
 **Message**:
 ```
+NOTIFICATION DU SYSTÈME DE SUIVI DU GC
+
 Bonjour ((display_name)),
 
-Ceci est un courriel de notification vous informant que vous avez été invité au ((organization_name)).
+Le présent courriel de notification a pour but de vous informer que vous avez reçu une invitation de ([organization_name]) sur le Système de suivi du GC.
 
-La prochaine fois que vous vous connecterez, vous pourrez voir les coordonnées de cette organisation.
+La prochaine fois que vous ouvrez une session, vous pourrez voir les détails de cette organisation.
 
-Merci beaucoup,
-
-Équipe Suivi
+Système de suivi du GC 
+Gouvernement du Canada
 ```
 ---
 #### Two Factor Code (EN) - Text
@@ -151,17 +167,20 @@ Veuillez vérifier votre compte avec le code suivant: ((verify_code)) pour perme
 
 **Subject**:
 ```
-Tracker Password Reset
+GC TRACKER – NOTIFICATION – Tracker Password Reset
 ```
 **Message**:
 ```
-Hello ((user)),
+GC TRACKER NOTIFICATION
 
-To reset your accounts password please follow the provided link: ((password_reset_url))
+Hi ((user)),
 
-Thanks,
+To reset your GC Tracker account password please follow the provided link: ((password_reset_url))
 
-Tracker Team
+Please note the above link will be valid for the next 24 hours.
+
+GC Tracker
+Government of Canada 
 ```
 ---
 #### User Password Reset (FR) - Email
@@ -169,17 +188,20 @@ Tracker Team
 
 **Subject**:
 ```
-Réinitialisation du mot de passe du compte Suivi
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Réinitialisation du mot de passe du Système de suivi
 ```
 **Message**:
 ```
-Bonjour ((user)),
+NOTIFICATION DU SYSTÈME DE SUIVI DU GC
 
-Pour réinitialiser le mot de passe de votre compte, veuillez suivre le lien fourni: ((password_reset_url))
+Bonjour ([user]),
 
-Merci beaucoup,
+Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : ([password_reset_url])
 
-Équipe Suivi
+Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
+
+Système de suivi du GC 
+Gouvernement du Canada
 ```
 ---
 #### Verification Email (EN) - Email
@@ -187,17 +209,18 @@ Merci beaucoup,
 
 **Subject**:
 ```
-Tracker Account Verification
+GC TRACKER – NOTIFICATION – Tracker Account Verification 
 ```
 **Message**:
 ```
-Hello ((user)),
+Hi ((user)),
 
 To verify your email address please follow the provided link: ((verify_email_url))
 
-Thanks,
+Please note the above link will be valid for 24 hours. 
 
-Tracker Team
+GC Tracker 
+Government of Canada 
 ```
 ---
 #### Verification Email (FR) - Email
@@ -205,15 +228,18 @@ Tracker Team
 
 **Subject**:
 ```
-Vérification du Compte Suivi
+SYSTÈME DE SUIVI DU GC – NOTIFICATION – Vérification de compte du Système de suivi 
 ```
 **Message**:
 ```
+NOTIFICATION DU SYSTÈME DE SUIVI DU GC
+
 Bonjour ((user)),
 
-Pour vérifier votre compte, veuillez suivre le lien fourni: ((verify_email_url))
+Pour vérifier votre adresse de courriel, veuillez cliquer sur le lien fourni: ((verify_email_url))
 
-Merci Beaucoup,
+Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
 
-Équipe Suivi
+Système de suivi du GC 
+Gouvernement du Canada
 ```
