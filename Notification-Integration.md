@@ -173,7 +173,7 @@ Hi ((user)),
 
 To reset your GC Tracker account password please follow the provided link: [Reset Password](((password_reset_url)))
 
-Please note the above link will be valid for the next 24 hours.
+Please note the above link will be valid for the next 60 minutes.
 
 GC Tracker
 Government of Canada 
@@ -194,7 +194,7 @@ Bonjour ((user)),
 
 Pour réinitialiser le mot de passe de votre compte du Système de suivi du GC, veuillez cliquer sur le lien fourni : [Réinitialisation du mot de passe](((password_reset_url)))
 
-Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
+Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 60 minutes.
 
 Système de suivi du GC 
 Gouvernement du Canada
@@ -213,7 +213,7 @@ Hi ((user)),
 
 To verify your email address please follow the provided link: [Verify Email](((verify_email_url)))
 
-Please note the above link will be valid for 24 hours. 
+Please note the above link will be valid for the next 60 minutes. 
 
 GC Tracker 
 Government of Canada 
@@ -234,7 +234,7 @@ Bonjour ((user)),
 
 Pour vérifier votre adresse de courriel, veuillez cliquer sur le lien fourni: [Vérification de compte](((verify_email_url)))
 
-Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 24 heures.
+Veuillez noter que le lien ci-dessus n’est valable que pour les prochaines 60 minutes.
 
 Système de suivi du GC 
 Gouvernement du Canada
