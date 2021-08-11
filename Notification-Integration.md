@@ -9,8 +9,8 @@ Tracker relies on [Notification](https://notification.canada.ca/) to send emails
 - [Organization Invite Notification (FR) - Email](#organization-invite-notification-fr---email)
 - [Two Factor Code (EN) - Text](#two-factor-code-en---text)
 - [Two Factor Code (FR) - Text](#two-factor-code-fr---text)
-- [User Password Reset (EN) - Email](#user-password-reset-en--email)
-- [User Password Reset (FR) - Email](#user-password-reset-fr--email)
+- [User Password Reset (EN) - Email](#user-password-reset-en---email)
+- [User Password Reset (FR) - Email](#user-password-reset-fr---email)
 - [Verification Email (EN) - Email](#verification-email-en---email)
 - [Verification Email (FR) - Email](#verification-email-fr---email)
 
