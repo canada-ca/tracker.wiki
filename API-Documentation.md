@@ -8,7 +8,7 @@
  - These permissions are stored in the users affiliation to the given organization.
  - This allows users to have different permissions levels for different organizations depending on the users needs.
 
-## User
+### User
 
 The User permission is the lowest level of permissions a user can have.
 
@@ -21,5 +21,5 @@ The following are the actions a user with the User level of permission can take:
  - [`findDomainByDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-domain-by-domain.js)
  - [`findMyDomains`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-my-domains.js)
 
-## Admin
-## Super Admin
+### Admin
+### Super Admin
