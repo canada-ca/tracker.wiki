@@ -54,6 +54,7 @@ Logging stack consists of 4 components:
 
 
 ## API
-We are using Python with [Graphene](https://graphene-python.org/) a Python GraphQL implementation to serve a GraphQL API to the user. The API is run inside a Docker Container that is provisioned by Kubernetes and scaled appropriately as determined by the volume of inbound HTTP requests.
+The Tracker API is exclusively focused on serving data, rather than HTML. It is a GraphQL API, chosen because of its [composability](https://en.wikipedia.org/wiki/Composability), [legibility](https://www.ribbonfarm.com/2010/07/26/a-big-little-idea-called-legibility/) and for the way it [enables both security and security automation](https://www.youtube.com/watch?v=gqvyCdyp3Nw).
+It is built with the [Express webserver](https://expressjs.com/) using the [express-graphql middleware](https://github.com/graphql/express-graphql), and follows the [Relay specifications for pagination](https://relay.dev/graphql/connections.htm).
 
-![GraphQL API](https://user-images.githubusercontent.com/7891920/79467571-4673a600-7fd4-11ea-819c-e228f5855e8b.png)
+![GraphQL API](https://user-images.githubusercontent.com/7891920/133628015-ecc6d3e1-4e09-4726-ad85-9b0c0ceb9fa1.png)
