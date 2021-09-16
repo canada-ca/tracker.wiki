@@ -8,6 +8,30 @@
  - These permissions are stored in the users affiliation to the given organization.
  - This allows users to have different permissions levels for different organizations depending on the users needs.
 
+### User
+
+ The `User` permission level is the lowest level that a registered user can have.
+ The `User` permission grants the following functionality:
+ - Ability to view a given organization
+ - View the given organizations domains and related scans
+ - Add/Update domains to the organization
+ - Request scans on domains
+
+### Admin
+
+ The `Admin` permission level is the middle level that a registered user can have, it may also be referred as `Org Admin`
+ The `Admin` permission grants the following functionality:
+ - All user level abilities to view given organization
+ - View the given organization affiliated users
+ - Remove domains from the organization
+ - Invite/Update/Remove users from the organization at user or admin level
+
+### Super Admin
+
+The `Super Admin` permission level is the highest level of permissions a registered user can have.
+This permission level gives the user the ability to do anything in Tracker other then user account related functionality. 
+
+## Complete Permissions Breakdown by Query, Mutation, and Subscription
 ### Queries
 - [`findDomainByDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-domain-by-domain.js) | `User` `Admin` `Super Admin`
 - [`findMe`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/find-me.js) | `User` `Admin` `Super Admin`
@@ -54,8 +78,8 @@
 - [`verifyPhoneNumber`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/verify-phone-number.js) | `User` `Admin` `Super Admin`
 
 ### Subscriptions
-- [`dkimScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dkim-scan-data.js) - `User` `Admin` `Super Admin`
-- [`dmarcScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dmarc-scan-data.js) - `User` `Admin` `Super Admin`
-- [`httpsScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/https-scan-data.js) - `User` `Admin` `Super Admin`
-- [`spfScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/spf-scan-data.js) - `User` `Admin` `Super Admin`
-- [`sslScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/ssl-scan-data.js) - `User` `Admin` `Super Admin`
+- [`dkimScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dkim-scan-data.js) | `User` `Admin` `Super Admin`
+- [`dmarcScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dmarc-scan-data.js) | `User` `Admin` `Super Admin`
+- [`httpsScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/https-scan-data.js) | `User` `Admin` `Super Admin`
+- [`spfScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/spf-scan-data.js) | `User` `Admin` `Super Admin`
+- [`sslScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/ssl-scan-data.js) | `User` `Admin` `Super Admin`
