@@ -1,1 +1,1 @@
-Welcome to the tracker wiki!
+Welcome to the Tracker wiki!
