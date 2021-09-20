@@ -1,6 +1,7 @@
 ## Quick Links
 - [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
 - [GraphQL Voyager (Schema Explorer)](https://tracker.alpha.canada.ca/voyager)
+- [Using GraphQL Playground](#using-graphql-playground)
 - [API Operations](#api-operations)
   - [Queries](#queries)
   - [Mutations](#mutations)
@@ -9,7 +10,94 @@
   - [User](#user)
   - [Admin](#admin)
   - [Super Admin](#super-admin)
-- [Using GraphQL Playground](#using-graphql-playground)
+
+## Using GraphQL Playground
+[GraphQL Playground](https://github.com/graphql/graphql-playground) provides an easy to use interface with the Tracker API allowing developers and users to write custom [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions) for development and testing purposes.
+
+### Getting Started
+
+To use Tracker's GraphQL API, the user will first need to authenticate themselves to access protected content, to do this follow these steps:
+1. Visit [Tracker GraphQL Playground](https://tracker.alpha.canada.ca/graphql)
+
+2. Authenticate your account using the [`signIn`](#signin) mutation:
+```graphql
+mutation {
+  signIn (input: {
+    userName: "<username>"
+    password: "<password>"
+  }) {
+    result {
+      ... on AuthResult {
+        authToken
+      }
+      ... on TFASignInResult {
+        sendMethod
+        authenticateToken
+      }
+    }
+  }
+}
+```
+
+2.5. If the user has TFA enabled they will have to execute the following mutation:
+```graphql
+mutation {
+  authenticate (input: {
+    authenticationCode: "<TFA code received through text or email>"
+    authenticateToken: "<token pasted from authenticateToken field>"
+  }) {
+    result {
+      ... on AuthResult {
+        authToken
+      }
+    }
+  }
+}
+```
+
+3. Copy the JWT from the `authToken` field:
+```json
+{
+  "data": {
+    "signIn": {
+      "result": {
+        "authToken": "<token to by copied>"
+      }
+    }
+  }
+}
+```
+4. Once you have copied the token you will need to paste it in the HTTP Headers Field that can be found on the bottom left of the IDE, in the following format:
+```json
+{
+  "authorization": "<token pasted here>"
+}
+```
+
+5. You will now be able to execute various [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions). Example Query:
+```graphql
+query {
+  findMyDomains(
+    first: 5
+    orderBy: { field: DOMAIN, direction: ASC }
+    search: "cyber.gc.ca"
+  ) {
+    edges {
+      node {
+        id
+        domain
+      }
+    }
+    totalCount
+    pageInfo {
+      startCursor
+      endCursor
+      hasNextPage
+      hasPreviousPage
+    }
+  }
+}
+```
 
 ## API Operations
 
@@ -267,90 +355,3 @@
 
 The `Super Admin` permission level is the highest level of permissions a registered user can have.
 This permission level gives the user the ability to do anything in Tracker other then user account related functionality.
-
-## Using GraphQL Playground
-[GraphQL Playground](https://github.com/graphql/graphql-playground) provides an easy to use interface with the Tracker API allowing developers and users to write custom [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions) for development and testing purposes.
-
-### Getting Started
-To use Tracker's GraphQL API, the user will first need to authenticate themselves to access protected content, to do this follow these steps:
-1. Visit [Tracker GraphQL Playground](https://tracker.alpha.canada.ca/graphql)
-
-2. Authenticate your account using the [`signIn`](#signin) mutation:
-```graphql
-mutation {
-  signIn (input: {
-    userName: "<username>"
-    password: "<password>"
-  }) {
-    result {
-      ... on AuthResult {
-        authToken
-      }
-      ... on TFASignInResult {
-        sendMethod
-        authenticateToken
-      }
-    }
-  }
-}
-```
-
-2.5. If the user has TFA enabled they will have to execute the following mutation:
-```graphql
-mutation {
-  authenticate (input: {
-    authenticationCode: "<TFA code received through text or email>"
-    authenticateToken: "<token pasted from authenticateToken field>"
-  }) {
-    result {
-      ... on AuthResult {
-        authToken
-      }
-    }
-  }
-}
-```
-
-3. Copy the JWT from the `authToken` field:
-```json
-{
-  "data": {
-    "signIn": {
-      "result": {
-        "authToken": "<token to by copied>"
-      }
-    }
-  }
-}
-```
-4. Once you have copied the token you will need to paste it in the HTTP Headers Field that can be found on the bottom left of the IDE, in the following format:
-```json
-{
-  "authorization": "<token pasted here>"
-}
-```
-
-5. You will now be able to execute various [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions). Example Query:
-```graphql
-query {
-  findMyDomains(
-    first: 5
-    orderBy: { field: DOMAIN, direction: ASC }
-    search: "cyber.gc.ca"
-  ) {
-    edges {
-      node {
-        id
-        domain
-      }
-    }
-    totalCount
-    pageInfo {
-      startCursor
-      endCursor
-      hasNextPage
-      hasPreviousPage
-    }
-  }
-}
-```
