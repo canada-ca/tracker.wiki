@@ -1,6 +1,236 @@
 # Tracker API Docs
 ### Quick Links
+
+- [API Operations](#api-operations)
 - [Tracker Permission Levels](#tracker-permission-levels)
+
+## API Operations
+
+### Queries
+
+#### `findDomainByDomain`
+- Query for a specific domain by providing a domain.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-domain-by-domain.js)
+
+#### `findMe`
+- Query the currently logged in user.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/find-me.js)
+
+#### `findMyDmarcSummaries`
+- Query for dmarc summaries the user has access to.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/dmarc-summaries/queries/find-my-dmarc-summaries.js)
+
+#### `findMyDomains`
+- Query for domains the user has access to.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-my-domains.js)
+
+#### `findMyOrganizations`
+- Query for organizations the user has access to.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/queries/find-my-organizations.js)
+
+#### `findOrganizationBySlug`
+- Query for a specific organizations by providing a slug.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/queries/find-organization-by-slug.js)
+
+#### `findUserByUserName`
+- Query for a specific user by providing a username.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/find-user-by-username.js)
+
+#### `isUserAdmin`
+- Query to check if requesting user has an admin permission level.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/is-user-admin.js)
+
+#### `isUserSuperAdmin`
+- Query to check if requesting user has a super admin permission level.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/is-user-super-admin.js)
+
+#### `mailSummary`
+- Query for email summary computed values, used to build summary cards.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/summaries/queries/mail-summary.js)
+
+#### `webSummary`
+- Query for web summary computed values, used to build summary cards.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/summaries/queries/web-summary.js)
+
+### Mutations
+
+#### `authenticate`
+- Allows users to give their credentials and retrieve a token that gives them access to restricted content.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/authenticate.js)
+
+#### `closeAccount`
+- Allows a user to close their account, or a super admin to close another user's account.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/close-account.js)
+
+#### `createDomain`
+- Allows user to create a new domain for an organization.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/create-domain.js)
+
+#### `createOrganization`
+- Allows user to create a new organization.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/create-organization.js)
+
+#### `inviteUserToOrg`
+- Allows admins and higher to invite users to any of their organizations, if the invited user does not have an account, they will be able to sign-up and be assigned to that organization in one mutation.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/invite-user-to-org.js)
+
+#### `leaveOrganization`
+- Allows users to leave a given organization.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/leave-organization.js)
+
+#### `refreshTokens`
+- Allows users to give their current auth token, and refresh token, and receive a freshly updated auth token.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/refresh-tokens.js)
+
+#### `removeDomain`
+- Allows the removal of a domain from a given organization.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/remove-domain.js)
+
+#### `removeOrganization`
+- Allows the removal of unused organizations.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/remove-organization.js)
+
+#### `removePhoneNumber`
+- Allows requesting user to remove phone number from their account.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/remove-phone-number.js)
+
+#### `removeUserFromOrg`
+- Allows admins or super admins to remove users from any of their affiliated organizations.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/remove-user-from-org.js)
+
+#### `requestScan`
+- Allows user to request an instant one-time scan on a requested domain.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/request-scan.js)
+
+#### `resetPassword`
+- Allows requesting user to take a token received in their email to reset their password.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/reset-password.js)
+
+#### `sendEmailVerification`
+- Allows user to re-send a verification if it failed or timed-out after account creation.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/send-email-verification.js)
+
+#### `sendPasswordResetLink`
+- Allows a user to provide their username and request that a password reset link be sent to their email.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/send-password-reset.js)
+
+#### `setPhoneNumber`
+- Allows requesting user to set a new phone number, and as well sending a code to verify the given phone number.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/set-phone-number.js) | `User` `Admin` `Super Admin`
+
+#### `signIn`
+- Allows users to give their credentials and either sign them in or re-direct them to a TFA form.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-in.js)
+
+#### `signOut`
+- Allows a user to sign out and clear their cookies.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-out.js)
+
+#### `signUp`
+- Allows new users to sign up for the sites services.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-up.js)
+
+#### `transferOrgOwnership`
+- Allows user to transfer organization ownership to another user in the given organization.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/transfer-org-ownership.js)
+
+#### `updateDomain`
+- Allows the modification of a domain for any updates it requires through out its lifetime.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/update-domain.js)
+
+#### `updateOrganization`
+- Allows the modification of an organization if any changes occur throughout its lifetime.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/update-organization.js)
+
+#### `updateUserPassword`
+- Allows the user to update their account password.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/update-user-password.js)
+
+#### `updateUserProfile`
+- Allows the user to update various profile attributes.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/update-user-profile.js)
+
+#### `updateUserRole`
+- Allows admins and super admins to update a users permission level on a given organization.
+- Permissions: [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/update-user-role.js)
+
+#### `verifyAccount`
+- Allows users to email verify their account. Providing additional functionality to their account.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/verify-account.js)
+
+#### `verifyOrganization`
+- Allows super admins to verify an organization.
+- Permissions: [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/verify-organization.js)
+
+#### `verifyPhoneNumber`
+- Allows the user to receive text message TFA codes. 
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/verify-phone-number.js)
+
+### Subscriptions
+
+#### `dkimScanData`
+- Allows user to receive DKIM one-time scan results.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dkim-scan-data.js)
+
+#### `dmarcScanData`
+- Allows user to receive DMARC one-time scan results.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dmarc-scan-data.js)
+
+#### `httpsScanData`
+- Allows user to receive HTTPS one-time scan results.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/https-scan-data.js)
+
+#### `spfScanData`
+- Allows user to receive SPF one-time scan results.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/spf-scan-data.js)
+
+#### `sslScanData`
+- Allows user to receive SSL one-time scan results.
+- Permissions: [`User`](#user) [`Admin`](#admin) [`Super Admin`](#super-admin)
+- [Code](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/ssl-scan-data.js)
 
 ## Tracker Permission Levels
 
@@ -30,56 +260,3 @@
 
 The `Super Admin` permission level is the highest level of permissions a registered user can have.
 This permission level gives the user the ability to do anything in Tracker other then user account related functionality. 
-
-## Complete Permissions Breakdown by Query, Mutation, and Subscription
-### Queries
-- [`findDomainByDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-domain-by-domain.js) | `User` `Admin` `Super Admin`
-- [`findMe`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/find-me.js) | `User` `Admin` `Super Admin`
-- [`findMyDmarcSummaries`](https://github.com/canada-ca/tracker/blob/master/api-js/src/dmarc-summaries/queries/find-my-dmarc-summaries.js) | `User` `Admin` `Super Admin`
-- [`findMyDomains`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/queries/find-my-domains.js) | `User` `Admin` `Super Admin`
-- [`findMyOrganizations`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/queries/find-my-organizations.js) | `User` `Admin` `Super Admin`
-- [`findOrganizationBySlug`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/queries/find-organization-by-slug.js) | `User` `Admin` `Super Admin`
-- [`findUserByUserName`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/find-user-by-username.js) | `Admin` `Super Admin`
-- [`isUserAdmin`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/is-user-admin.js) | `User` `Admin` `Super Admin`
-- [`isUserSuperAdmin`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/queries/is-user-super-admin.js) | `User` `Admin` `Super Admin`
-- [`mailSummary`](https://github.com/canada-ca/tracker/blob/master/api-js/src/summaries/queries/mail-summary.js) | `User` `Admin` `Super Admin`
-- [`webSummary`](https://github.com/canada-ca/tracker/blob/master/api-js/src/summaries/queries/web-summary.js) | `User` `Admin` `Super Admin`
-
-
-
-### Mutations
-- [`authenticate`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/authenticate.js) | `User` `Admin` `Super Admin`
-- [`closeAccount`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/close-account.js) | `User` `Admin` `Super Admin`
-- [`createDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/create-domain.js) | `User` `Admin` `Super Admin`
-- [`createOrganization`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/create-organization.js) | `User` `Admin` `Super Admin`
-- [`inviteUserToOrg`](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/invite-user-to-org.js) | `Admin` `Super Admin`
-- [`leaveOrganization`](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/leave-organization.js) | `User` `Admin` `Super Admin`
-- [`refreshTokens`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/refresh-tokens.js) | `User` `Admin` `Super Admin`
-- [`removeDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/remove-domain.js) | `Admin` `Super Admin`
-- [`removeOrganization`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/remove-organization.js) | `Admin` `Super Admin`
-- [`removePhoneNumber`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/remove-phone-number.js) | `User` `Admin` `Super Admin`
-- [`removeUserFromOrg`](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/remove-user-from-org.js) | `Admin` `Super Admin`
-- [`requestScan`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/request-scan.js) | `User` `Admin` `Super Admin`
-- [`resetPassword`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/reset-password.js) | `User` `Admin` `Super Admin`
-- [`sendEmailVerification`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/send-email-verification.js) | `User` `Admin` `Super Admin`
-- [`sendPasswordResetLink`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/send-password-reset.js) | `User` `Admin` `Super Admin`
-- [`setPhoneNumber`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/set-phone-number.js) | `User` `Admin` `Super Admin`
-- [`signIn`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-in.js) | `User` `Admin` `Super Admin`
-- [`signOut`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-out.js) | `User` `Admin` `Super Admin`
-- [`signUp`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/sign-up.js) | `User` `Admin` `Super Admin`
-- [`transferOrgOwnership`](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/transfer-org-ownership.js) | `Admin` `Super Admin`
-- [`updateDomain`](https://github.com/canada-ca/tracker/blob/master/api-js/src/domain/mutations/update-domain.js) | `User` `Admin` `Super Admin`
-- [`updateOrganization`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/update-organization.js) | `Admin` `Super Admin`
-- [`updateUserPassword`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/update-user-password.js) | `User` `Admin` `Super Admin`
-- [`updateUserProfile`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/update-user-profile.js) | `User` `Admin` `Super Admin`
-- [`updateUserRole`](https://github.com/canada-ca/tracker/blob/master/api-js/src/affiliation/mutations/update-user-role.js) | `Admin` `Super Admin`
-- [`verifyAccount`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/verify-account.js) | `User` `Admin` `Super Admin`
-- [`verifyOrganization`](https://github.com/canada-ca/tracker/blob/master/api-js/src/organization/mutations/verify-organization.js) | `Super Admin`
-- [`verifyPhoneNumber`](https://github.com/canada-ca/tracker/blob/master/api-js/src/user/mutations/verify-phone-number.js) | `User` `Admin` `Super Admin`
-
-### Subscriptions
-- [`dkimScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dkim-scan-data.js) | `User` `Admin` `Super Admin`
-- [`dmarcScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/dmarc-scan-data.js) | `User` `Admin` `Super Admin`
-- [`httpsScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/https-scan-data.js) | `User` `Admin` `Super Admin`
-- [`spfScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/email-scan/subscriptions/spf-scan-data.js) | `User` `Admin` `Super Admin`
-- [`sslScanData`](https://github.com/canada-ca/tracker/blob/master/api-js/src/web-scan/subscriptions/ssl-scan-data.js) | `User` `Admin` `Super Admin`
