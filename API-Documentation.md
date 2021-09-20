@@ -330,4 +330,27 @@ mutation {
 }
 ```
 
-5. You will now be able to execute various [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions).
+5. You will now be able to execute various [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions). Example Query:
+```graphql
+query {
+  findMyDomains(
+    first: 5
+    orderBy: { field: DOMAIN, direction: ASC }
+    search: "cyber.gc.ca"
+  ) {
+    edges {
+      node {
+        id
+        domain
+      }
+    }
+    totalCount
+    pageInfo {
+      startCursor
+      endCursor
+      hasNextPage
+      hasPreviousPage
+    }
+  }
+}
+```
