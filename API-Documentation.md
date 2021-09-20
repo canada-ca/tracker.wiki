@@ -1,8 +1,13 @@
-# Tracker API Docs
-### Quick Links
+## Quick Links
 
 - [API Operations](#api-operations)
+  - [Queries](#queries)
+  - [Mutations](#mutations)
+  - [Subscriptions](#subscriptions)
 - [Tracker Permission Levels](#tracker-permission-levels)
+  - [User](#user)
+  - [Admin](#admin)
+  - [Super Admin](#super-admin)
 
 ## API Operations
 
