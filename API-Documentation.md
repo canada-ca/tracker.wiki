@@ -274,6 +274,7 @@ This permission level gives the user the ability to do anything in Tracker other
 ### Getting Started
 To use Tracker's GraphQL API, the user will first need to authenticate themselves to access protected content, to do this follow these steps:
 1. Visit [Tracker GraphQL Playground](https://tracker.alpha.canada.ca/graphql)
+
 2. Authenticate your account using the [`signIn`](#signin) mutation:
 ```graphql
 mutation {
@@ -293,6 +294,23 @@ mutation {
   }
 }
 ```
+
+2.5. If the user has TFA enabled they will have to execute the following mutation:
+```graphql
+mutation {
+  authenticate (input: {
+    authenticationCode: "<TFA code received through text or email>"
+    authenticateToken: "<token pasted from authenticateToken field>"
+  }) {
+    result {
+      ... on AuthResult {
+        authToken
+      }
+    }
+  }
+}
+```
+
 3. Copy the JWT from the `authToken` field:
 ```json
 {
@@ -311,4 +329,5 @@ mutation {
   "authorization": "<token pasted here>"
 }
 ```
+
 5. You will now be able to execute various [Queries](#queries), [Mutations](#mutations), and [Subscriptions](#subscriptions).
