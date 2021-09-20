@@ -1,5 +1,6 @@
 ## Quick Links
-
+- [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
+- [GraphQL Voyager (Explorer)](https://tracker.alpha.canada.ca/voyager)
 - [API Operations](#api-operations)
   - [Queries](#queries)
   - [Mutations](#mutations)
