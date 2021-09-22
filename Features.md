@@ -8,26 +8,26 @@ The main feature of _Tracker_ is the ability to determine how the Government of 
 - Valid DKIM
 - Valid DMARC
 
-#### Summary View
+### Summary View
 
 Users will be able to view the overall HTTPS/DMARC compliance of every GC domain.
 
-#### View by organization or domain
+### View by organization or domain
 
 Users can drill down to view the overall departmental HTTPS/DMARC compliance as well as scan results for each individual domain.
 
-#### Aggregate DMARC report Data
+### Aggregate DMARC report Data
 
 Providing the user has appropriate permissions, they will be able to view the Aggregate DMARC reporting for each domain, including a historical view of the last 13 months.
 
-#### Search
+### Search
 
 Users can search for organizations or individual domains, depending on where they are within the applicaiton.
 
-#### Sorting
+### Sorting
 
 The table columns are sortable to rank compliance levels across departments or domains.
 
-#### Overall metrics
+### Overall metrics
 
 The overall percentage of Government of Canada domains that enforce HTTPS/DMARC is displayed on the home page.
