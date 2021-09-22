@@ -1,4 +1,4 @@
-Tracker relies on [Notification](https://notification.canada.ca/) to send emails and text messages for various purposes.
+Tracker relies on [GC Notify](https://notification.canada.ca/) to send emails and text messages for various purposes.
 
 ### Templates
 - [Authenticate Security Code - Email](#authenticate-security-code---email)
