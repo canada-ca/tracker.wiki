@@ -77,3 +77,21 @@ true
 ]
 
 ```
+
+## Restoring the database
+
+Tracker is primarily protected from data loss by it's [clustered database setup](https://www.arangodb.com/docs/stable/architecture-deployment-modes-cluster-architecture.html#structure-of-an-arangodb-cluster), spreading components of the database across multiple VM's in multiple availability zones.
+But life being what it is, we also make a daily backup via a [cronjob](https://github.com/canada-ca/tracker/tree/master/app/jobs/backup/gke).
+
+The backups are stored in Cloud Storage and can be down loaded using [gsutil](https://cloud.google.com/storage/docs/gsutil).
+```bash
+gsutil -m cp -r \
+  "gs://gc-tracker-backups/tracker-backup-2022-05-12T04:04+00:00" \
+  .
+```
+
+With the folder sitting on your local drive, just port forward and restore, similar to what we did above.
+```bash
+kubectl port-forward -n db svc/arangodb 8529:8529
+arangorestore --server.database track_dmarc --create-database true --create-collection true --include-system-collections true --input-directory "tracker-backup-2022-05-12T04:04+00:00"
+```
