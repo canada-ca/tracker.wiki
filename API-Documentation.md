@@ -1,7 +1,8 @@
 ## Quick Links
 - [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
-- [GraphQL Voyager (Schema Explorer)](https://tracker.alpha.canada.ca/voyager)
+- [GraphQL Voyager (Schema Explorer)](https://ivangoncharov.github.io/graphql-voyager/)
 - [Using GraphQL Playground](#using-graphql-playground)
+- [Using GraphQL Voyager](#using-graphql-voyager)
 - [API Operations](#api-operations)
   - [Queries](#queries)
   - [Mutations](#mutations)
@@ -98,6 +99,25 @@ query {
   }
 }
 ```
+
+## Using GraphQL Voyager
+
+With [GraphQL Voyager](https://github.com/IvanGoncharov/graphql-voyager) you can visually explore your GraphQL API as an interactive graph. This is a great tool when designing or discussing your data model.
+
+### How to use
+
+1. Obtain specially crafted introspection query:
+    - Navigate to [GraphQL Voyager (Schema Explorer)](https://ivangoncharov.github.io/graphql-voyager/)
+    - Click "Change Schema”.
+    - Click the "Introspection" tab.
+    - Click “Copy Introspection Query”.
+
+2. Execute introspection query agains target GraphQL endpoint:
+    - Go to [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
+    - Paste introspection query into the request.
+    - Issue the request.
+
+3. Copy and paste obtained GraphQL schema to Voyager and click "Display".
 
 ## API Operations
 
