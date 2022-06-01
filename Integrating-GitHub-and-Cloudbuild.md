@@ -9,10 +9,11 @@ This sheds some light on how we solve these problems for Tracker.
 ## From GitHub to Cloudbuild
 
 We use a [Cloud Source repository](https://source.cloud.google.com/track-compliance/github_canada-ca_tracker?authuser=2) to mirror our GitHub repo inside GCP. This is done via a [webhook](https://github.com/canada-ca/tracker/settings/hooks) which is created when setting up the mirror.
+
 ![image](https://user-images.githubusercontent.com/109692/171496443-fddc8123-68c1-474a-85d2-fae8f500b450.png)
 
-
 When we create [triggers](https://cloud.google.com/build/docs/triggers), those triggers fire based on events from the mirrored repository.
+
 ![image](https://user-images.githubusercontent.com/109692/171491470-f91fe37c-e8f7-4039-af6d-73ae59aec965.png)
 
 ## From Cloudbuild to GitHub
