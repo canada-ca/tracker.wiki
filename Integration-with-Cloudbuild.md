@@ -1,4 +1,4 @@
-Google's [Cloudbuild GitHub Integration](https://github.com/marketplace/google-cloud-build) between Cloudbuild and Github is currently very simplistic. It expects a single `cloudbuild.yaml` file in the repo root which is not the case when you're following the [monorepo](https://en.wikipedia.org/wiki/Monorepo) pattern. In a monorepo, services are parcelled off in subfolders, each containing a `cloudbuild.yaml` with the steps needed to build that service. 
+Google's [Cloudbuild GitHub Integration](https://github.com/marketplace/google-cloud-build) between Cloudbuild and Github is currently very simplistic. It expects a single `cloudbuild.yaml` file in the repo root which is not the case when you're following the [monorepo](https://en.wikipedia.org/wiki/Monorepo) pattern. In a monorepo, services are parcelled off in subfolders, each containing their own separate `cloudbuild.yaml` containing the steps needed to build that service. 
 
 Without being able to use the existing cloudbuild integration we have two problems:
 * getting notifications from GitHub to Cloudbuild
