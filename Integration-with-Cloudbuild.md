@@ -40,4 +40,4 @@ gcloud beta run deploy --service-account=build-trigger-viewer@track-compliance.i
 
 ### Details
 
-The annoying first time setup stuff is detailed in the [cloudbuild-status-reporter repo](https://github.com/sleepycat/cloudbuild-status-reporter) and shouldn't need to be repeated.
+The annoying first time setup stuff is detailed in the [cloudbuild-status-reporter repo](https://github.com/sleepycat/cloudbuild-status-reporter) and also covered in Google's documentation on [triggering Cloud run from PubSub](https://cloud.google.com/run/docs/tutorials/pubsub). These steps shouldn't need to be repeated.
