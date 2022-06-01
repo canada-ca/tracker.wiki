@@ -1,12 +1,16 @@
-The [monorepo](https://en.wikipedia.org/wiki/Monorepo) pattern is commonly [used alongside microservice architecture](https://circleci.com/blog/monorepo-dev-practices/). Google's [Cloudbuild GitHub Integration](https://github.com/marketplace/google-cloud-build) between Cloudbuild and Github is currently very simplistic. It expects a single `cloudbuild.yaml` file in the repo root which is not the case when you're following the monorepo pattern. In a monorepo, services are parcelled off in subfolders, each containing their own separate `cloudbuild.yaml` containing the steps needed to build that service. 
+The [monorepo](https://en.wikipedia.org/wiki/Monorepo) pattern is commonly [used alongside microservice architecture](https://circleci.com/blog/monorepo-dev-practices/). While Cloudbuild itself works nicely with monorepos, Google's [Cloudbuild GitHub Integration](https://github.com/marketplace/google-cloud-build) does not. It expects a single `cloudbuild.yaml` file in the repo root, while in a monorepo, services are parcelled off in subfolders each containing their own separate `cloudbuild.yaml` with the steps needed to build that service. 
 
 Without being able to use the existing cloudbuild integration we have two problems:
 * getting notifications from GitHub to Cloudbuild
 * getting notifications from Cloudbuild to GitHub
 
+This sheds some light on how we solve these problems for Tracker.
+
 ## From GitHub to Cloudbuild
 
 We use a [Cloud Source repository](https://source.cloud.google.com/track-compliance/github_canada-ca_tracker?authuser=2) to mirror our GitHub repo inside GCP. This is done via a [webhook](https://github.com/canada-ca/tracker/settings/hooks) which is created when setting up the mirror.
+![image](https://user-images.githubusercontent.com/109692/171496443-fddc8123-68c1-474a-85d2-fae8f500b450.png)
+
 
 When we create [triggers](https://cloud.google.com/build/docs/triggers), those triggers fire based on events from the mirrored repository.
 ![image](https://user-images.githubusercontent.com/109692/171491470-f91fe37c-e8f7-4039-af6d-73ae59aec965.png)
