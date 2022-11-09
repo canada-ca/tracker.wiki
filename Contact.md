@@ -1,1 +1,0 @@
-If you have questions or feedback about Tracker, please open an issue in either [GitHub repository](https://canada-ca.github.io/tracker/code-and-repositories/), or email the [TBS Cyber Security mailbox](zzTBSCybers@tbs-sct.gc.ca).
