@@ -1,5 +1,5 @@
 ## Quick Links
-- [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
+- [GraphQL Playground (IDE)](https://tracker.canada.ca/graphql)
 - [GraphQL Voyager (Schema Explorer)](https://ivangoncharov.github.io/graphql-voyager/)
 - [Using GraphQL Playground](#using-graphql-playground)
 - [Using GraphQL Voyager](#using-graphql-voyager)
@@ -18,7 +18,7 @@
 ### Getting Started
 
 To use Tracker's GraphQL API, the user will first need to authenticate themselves to access protected content, to do this follow these steps:
-1. Visit [Tracker GraphQL Playground](https://tracker.alpha.canada.ca/graphql)
+1. Visit [Tracker GraphQL Playground](https://tracker.canada.ca/graphql)
 
 2. Authenticate your account using the [`signIn`](#signin) mutation:
 ```graphql
@@ -113,7 +113,7 @@ With [GraphQL Voyager](https://github.com/IvanGoncharov/graphql-voyager) you can
     - Click “Copy Introspection Query”.
 
 2. Execute introspection query agains target GraphQL endpoint:
-    - Go to [GraphQL Playground (IDE)](https://tracker.alpha.canada.ca/graphql)
+    - Go to [GraphQL Playground (IDE)](https://tracker.canada.ca/graphql)
     - Paste introspection query into the request.
     - Issue the request.
 
